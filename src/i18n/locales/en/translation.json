@@ -291,7 +291,7 @@
     },
     "work": {
       "title": "Work you can explore.",
-      "description": "Try four interactive projects, then browse example designs for dashboards and private web apps.",
+      "description": "Try five interactive projects, then browse example designs for dashboards and private web apps.",
       "featured": "See how a café can reward repeat visits: add the final stamp and redeem a free coffee. No account needed.",
       "concepts": "Design concepts"
     },
@@ -394,7 +394,8 @@
       "notFound": "Page Not Found | Abel Nerea",
       "finance": "Smart Finance Tracker Demo | Abel Nerea",
       "hub": "UnifiedLife Hub Demo | Abel Nerea",
-      "vault": "Legacy Vault Demo | Abel Nerea"
+      "vault": "Legacy Vault Demo | Abel Nerea",
+      "assets": "Asset Manager Demo | Abel Nerea"
     },
     "finance": {
       "title": "Smart Finance Tracker",
@@ -546,6 +547,47 @@
           "title": "The rainy picnic",
           "text": "The rain came just as we unfolded the blanket. We moved to the porch, made paper boats from the picnic bags, and stayed out until dark."
         }
+      }
+    },
+    "assets": {
+      "title": "Asset Manager",
+      "description": "Explore a fictional household’s asset inventory. Filter by owner, revise a sample value, and see the dashboard recalculate.",
+      "featured": "See how a household could organize property and belongings in one place. Filter by owner or update a sample valuation to see the totals change.",
+      "try": "Try Asset Manager",
+      "inventory": "Asset inventory",
+      "sample": "Fictional data",
+      "filter": "Filter by owner",
+      "edit": "Edit value",
+      "editLabel": "Edit value: {{name}}",
+      "newValue": "New estimated value (PLN)",
+      "invalid": "Enter a whole number from 1 to 99,999,999, without separators.",
+      "save": "Save value",
+      "cancel": "Cancel",
+      "reset": "Reset demo",
+      "boundary": "Changes are temporary. This demo uses fictional assets and does not store data or provide valuations.",
+      "overview": "Portfolio overview",
+      "total": "Estimated total",
+      "breakdown": "Value by category",
+      "inquire": "Ask about a custom dashboard",
+      "count_one": "{{count}} asset",
+      "count_other": "{{count}} assets",
+      "owners": {
+        "all": "All owners",
+        "maya": "Maya",
+        "leon": "Leon",
+        "shared": "Shared"
+      },
+      "categories": {
+        "property": "Property",
+        "equipment": "Equipment",
+        "collection": "Collections"
+      },
+      "items": {
+        "studio": "Studio apartment",
+        "land": "Garden plot",
+        "bicycle": "Touring bicycle",
+        "piano": "Digital piano",
+        "prints": "Print collection"
       }
     }
   }

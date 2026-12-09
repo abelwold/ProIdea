@@ -291,7 +291,7 @@
     },
     "work": {
       "title": "Zobacz, co tworzę.",
-      "description": "Wypróbuj cztery interaktywne projekty, a potem zobacz przykładowe projekty paneli i prywatnych aplikacji.",
+      "description": "Wypróbuj pięć interaktywne projekty, a potem zobacz przykładowe projekty paneli i prywatnych aplikacji.",
       "featured": "Zobacz, jak kawiarnia może nagradzać stałych klientów. Dodaj ostatnią pieczątkę i odbierz kawę. Nie musisz zakładać konta.",
       "concepts": "Koncepcje projektów"
     },
@@ -396,7 +396,8 @@
       "notFound": "Nie znaleziono strony | Abel Nerea",
       "finance": "Smart Finance Tracker Demo | Abel Nerea",
       "hub": "UnifiedLife Hub Demo | Abel Nerea",
-      "vault": "Legacy Vault Demo | Abel Nerea"
+      "vault": "Legacy Vault Demo | Abel Nerea",
+      "assets": "Asset Manager Demo | Abel Nerea"
     },
     "finance": {
       "title": "Smart Finance Tracker",
@@ -552,6 +553,49 @@
           "title": "Piknik w deszczu",
           "text": "Deszcz zaczął padać, gdy rozłożyliśmy koc. Przenieśliśmy się na ganek, z papierowych toreb zrobiliśmy łódki i zostaliśmy na dworze do zmroku."
         }
+      }
+    },
+    "assets": {
+      "title": "Asset Manager",
+      "description": "Przejrzyj fikcyjny majątek domowy. Filtruj według właściciela, zmień przykładową wycenę i zobacz, jak panel przelicza wartości.",
+      "featured": "Zobacz, jak uporządkować nieruchomości i wyposażenie w jednym miejscu. Wybierz właściciela lub zmień przykładową wycenę, aby zobaczyć nowe sumy.",
+      "try": "Wypróbuj Asset Manager",
+      "inventory": "Rejestr majątku",
+      "sample": "Fikcyjne dane",
+      "filter": "Filtruj według właściciela",
+      "edit": "Zmień wartość",
+      "editLabel": "Zmień wartość: {{name}}",
+      "newValue": "Nowa wartość szacunkowa (PLN)",
+      "invalid": "Wpisz liczbę całkowitą od 1 do 99 999 999 bez separatorów.",
+      "save": "Zapisz wartość",
+      "cancel": "Anuluj",
+      "reset": "Przywróć dane demo",
+      "boundary": "Zmiany są tymczasowe. Demo zawiera fikcyjny majątek, nie zapisuje danych i nie wykonuje wycen.",
+      "overview": "Podsumowanie majątku",
+      "total": "Łączna wartość szacunkowa",
+      "breakdown": "Wartość według kategorii",
+      "inquire": "Zapytaj o własny panel",
+      "count_one": "{{count}} pozycja",
+      "count_few": "{{count}} pozycje",
+      "count_many": "{{count}} pozycji",
+      "count_other": "{{count}} pozycji",
+      "owners": {
+        "all": "Wszyscy właściciele",
+        "maya": "Maya",
+        "leon": "Leon",
+        "shared": "Wspólne"
+      },
+      "categories": {
+        "property": "Nieruchomości",
+        "equipment": "Wyposażenie",
+        "collection": "Kolekcje"
+      },
+      "items": {
+        "studio": "Kawalerka",
+        "land": "Działka ogrodowa",
+        "bicycle": "Rower trekkingowy",
+        "piano": "Pianino cyfrowe",
+        "prints": "Kolekcja grafik"
       }
     }
   }

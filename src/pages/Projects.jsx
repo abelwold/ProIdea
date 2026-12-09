@@ -4,10 +4,10 @@ import PageIntro from '../components/PageIntro';
 import LoyaltyCard from '../components/LoyaltyCard';
 import FinanceSummary from '../components/FinanceSummary';
 import VaultSummary from '../components/VaultSummary';
+import AssetSummary from '../components/AssetSummary';
 import HubSummary from '../components/HubSummary';
 
 const concepts = [
-  ['assetManager', 'Asset_Manager.png'],
   ['milestoneTracker', 'Milestone_Tracker.png'],
   ['familyTree', 'Family_Tree_Viewer.png'],
   ['cloudDashboard', 'Private_Cloud_Dashboard.png'],
@@ -53,6 +53,15 @@ export default function Projects() {
           <Link className="button button-primary" to="/projects/legacy-vault">{t('studio.vault.try')}</Link>
         </div>
         <VaultSummary />
+      </section>
+      <section className="shell split featured-work featured-secondary" aria-labelledby="assets-featured-title">
+        <div>
+          <p className="eyebrow">{t('studio.demo.badge')}</p>
+          <h2 id="assets-featured-title">{t('studio.assets.title')}</h2>
+          <p className="body-copy">{t('studio.assets.featured')}</p>
+          <Link className="button button-primary" to="/projects/asset-manager">{t('studio.assets.try')}</Link>
+        </div>
+        <AssetSummary />
       </section>
       <section className="shell section" aria-labelledby="concepts">
         <h2 id="concepts">{t('studio.work.concepts')}</h2>

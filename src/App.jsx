@@ -9,6 +9,7 @@ import LoyaltyDemo from './pages/LoyaltyDemo';
 import FinanceDemo from './pages/FinanceDemo';
 import UnifiedLifeDemo from './pages/UnifiedLifeDemo';
 import LegacyVaultDemo from './pages/LegacyVaultDemo';
+import AssetManagerDemo from './pages/AssetManagerDemo';
 import Pricing from './pages/Pricing';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -16,7 +17,7 @@ import PageIntro from './components/PageIntro';
 
 const pageNames = {
   '/': 'home', '/about': 'about', '/contact': 'contact',
-  '/projects': 'projects', '/projects/loyalty-card': 'demo', '/projects/finance-tracker': 'finance', '/projects/unifiedlife-hub': 'hub', '/projects/legacy-vault': 'vault', '/pricing': 'pricing',
+  '/projects': 'projects', '/projects/loyalty-card': 'demo', '/projects/finance-tracker': 'finance', '/projects/unifiedlife-hub': 'hub', '/projects/legacy-vault': 'vault', '/projects/asset-manager': 'assets', '/pricing': 'pricing',
 };
 const siteOrigin = 'https://pro-idea-abels-projects-56f2149c.vercel.app';
 
@@ -82,6 +83,7 @@ function SiteLayout() {
           <Route path="/projects/finance-tracker" element={<FinanceDemo />} />
           <Route path="/projects/unifiedlife-hub" element={<UnifiedLifeDemo />} />
           <Route path="/projects/legacy-vault" element={<LegacyVaultDemo />} />
+          <Route path="/projects/asset-manager" element={<AssetManagerDemo />} />
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />

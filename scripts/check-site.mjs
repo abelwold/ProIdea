@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
+import { getAssetView, parseAssetValue, sampleAssets, updateAssetValue } from '../src/lib/asset-demo.js';
 import { canOpen, keepsakes, makeCapsule, openingDays, sampleToday } from '../src/lib/vault-demo.js';
 import { demoItems, findHubItems, hubSections } from '../src/lib/hub-demo.js';
 import { addExpense, budget, expenseTotals, initialDemo, parseAmount } from '../src/lib/finance-demo.js';
@@ -31,7 +32,7 @@ const tokens = value => (value.match(/\{\{\w+\}\}/g) ?? []).sort();
 for (const key of englishKeys) assert.deepEqual(tokens(strings[0].get(key)), tokens(strings[1].get(key)), key);
 for (const file of ['public/resume.pdf', 'public/resume.htm', 'dist/resume.pdf', 'dist/resume.htm']) assert.ok(!existsSync(file), file);
 const sitemap = readFileSync('public/sitemap.xml', 'utf8');
-for (const route of ['/projects', '/projects/loyalty-card', '/projects/finance-tracker', '/projects/unifiedlife-hub', '/projects/legacy-vault', '/pricing', '/about', '/contact']) assert.ok(sitemap.includes(route + '</loc>'));
+for (const route of ['/projects', '/projects/loyalty-card', '/projects/finance-tracker', '/projects/unifiedlife-hub', '/projects/legacy-vault', '/projects/asset-manager', '/pricing', '/about', '/contact']) assert.ok(sitemap.includes(route + '</loc>'));
 console.log('Verified service destinations and prices, EN/PL translation parity, sitemap routes, and CV exclusion.');
 
 assert.equal(parseAmount('24,50'), 2450);
@@ -70,3 +71,16 @@ assert.equal(makeCapsule('unknown', openingDays[0]), null);
 assert.equal(makeCapsule('letter', sampleToday), null);
 assert.equal(canOpen(null, openingDays[0]), false);
 console.log('Verified the Legacy Vault opening gate, allowed sample choices, and localized keepsakes.');
+
+const shared = getAssetView(sampleAssets, 'shared');
+assert.equal(shared.total, 84800);
+assert.deepEqual(shared.rows.map(asset => asset.id), ['land', 'piano']);
+assert.deepEqual(shared.groups.map(group => group.value), [78000, 6800, 0]);
+const revalued = updateAssetValue(sampleAssets, 'piano', 7500);
+assert.equal(getAssetView(revalued, 'shared').total, shared.total + 700);
+assert.equal(getAssetView(sampleAssets, 'shared').total, shared.total);
+for (const malformed of ['-2', '0', '1e3', '.1', '1,200', '12 000', '100000000', 'NaN']) assert.equal(parseAssetValue(malformed), null);
+assert.equal(parseAssetValue(' 7500 '), 7500);
+assert.equal(updateAssetValue(sampleAssets, 'unknown', 123), sampleAssets);
+assert.equal(updateAssetValue(sampleAssets, 'piano', 9.5), sampleAssets);
+console.log('Verified Asset Manager filters, category and total calculations, validation, and immutable sample records.');
