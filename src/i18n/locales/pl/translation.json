@@ -291,7 +291,7 @@
     },
     "work": {
       "title": "Zobacz, co tworzę.",
-      "description": "Wypróbuj kartę lojalnościową i planer finansów, a potem zobacz przykładowe projekty paneli i prywatnych aplikacji.",
+      "description": "Wypróbuj trzy interaktywne projekty, a potem zobacz przykładowe projekty paneli i prywatnych aplikacji.",
       "featured": "Zobacz, jak kawiarnia może nagradzać stałych klientów. Dodaj ostatnią pieczątkę i odbierz kawę. Nie musisz zakładać konta.",
       "concepts": "Koncepcje projektów"
     },
@@ -394,7 +394,8 @@
       "demo": "Demo karty lojalnościowej | Abel Nerea",
       "pricing": "Usługi i cennik | Abel Nerea",
       "notFound": "Nie znaleziono strony | Abel Nerea",
-      "finance": "Smart Finance Tracker Demo | Abel Nerea"
+      "finance": "Smart Finance Tracker Demo | Abel Nerea",
+      "hub": "UnifiedLife Hub Demo | Abel Nerea"
     },
     "finance": {
       "title": "Smart Finance Tracker",
@@ -440,6 +441,74 @@
       "empty": "Brak wydatków. Dodaj nowy lub zresetuj demo.",
       "customTitle": "Potrzebujesz panelu dla swojej firmy?",
       "customCopy": "Opowiedz, co dziś śledzisz i które dane chcesz widzieć w jednym miejscu.",
+      "inquire": "Zapytaj o własny panel"
+    },
+    "hub": {
+      "title": "UnifiedLife Hub",
+      "description": "Poznaj przykładowy panel rodzinny, który łączy plany podróży, dokumenty i wspomnienia. Nie potrzebujesz konta ani własnych plików.",
+      "featured": "Przełączaj się między podróżami, dokumentami i wspomnieniami. Otwórz przykładowy wpis, przeszukaj archiwum lub przypnij coś na później.",
+      "try": "Wypróbuj UnifiedLife Hub",
+      "archiveTitle": "Panel rodzinny",
+      "sample": "Fikcyjne wpisy",
+      "count_one": "{{count}} wpis",
+      "count_few": "{{count}} wpisy",
+      "count_many": "{{count}} wpisów",
+      "count_other": "{{count}} wpisów",
+      "results_one": "{{count}} pasujący wpis",
+      "results_few": "{{count}} pasujące wpisy",
+      "results_many": "{{count}} pasujących wpisów",
+      "results_other": "{{count}} pasujących wpisów",
+      "groups": "Sekcje panelu",
+      "sections": {
+        "trips": "Podróże",
+        "documents": "Dokumenty",
+        "memories": "Wspomnienia"
+      },
+      "search": "Szukaj w tej sekcji",
+      "pinnedOnly": "Tylko przypięte",
+      "empty": "Nie ma wpisów pasujących do tych filtrów.",
+      "clear": "Wyczyść filtry",
+      "pin": "Przypnij",
+      "pinned": "Przypięte",
+      "pinLabel": "Przypnij lub odepnij: {{title}}",
+      "tags": {
+        "planned": "Plan podróży",
+        "checklist": "Lista",
+        "note": "Notatka",
+        "journal": "Wpis w dzienniku",
+        "recipe": "Przepis"
+      },
+      "items": {
+        "rail": {
+          "title": "Weekend w Krakowie",
+          "text": "Sobota: pociąg z Warszawy, obiad w pobliżu Starego Miasta i popołudniowy spacer nad Wisłą. Niedziela: wizyta w muzeum przed powrotem."
+        },
+        "coast": {
+          "title": "Gdańsk nad morzem",
+          "text": "Dwudniowy plan ze spacerem wzdłuż nabrzeża, popołudniem na plaży i kawiarnią na wypadek deszczu."
+        },
+        "packing": {
+          "title": "Lista rzeczy na weekend",
+          "text": "Spakuj lekką kurtkę, ładowarkę do telefonu, bidon i kopię planu podróży pociągiem."
+        },
+        "reservation": {
+          "title": "Notatka o wizycie w muzeum",
+          "text": "Przykładowe przypomnienie: przyjdź 15 minut przed wejściem. Przed wyjściem sprawdź godziny otwarcia. Nie ma tu prawdziwej rezerwacji."
+        },
+        "picnic": {
+          "title": "Pierwszy piknik wiosny",
+          "text": "Wspomnienie o świeżym chlebie, truskawkach i popołudniu w parku, gdy wreszcie zrobiło się ciepło."
+        },
+        "recipe": {
+          "title": "Niedzielne ciasto z jabłkami",
+          "text": "Rodzinna notatka z przepisu: użyj kwaśnych jabłek, dodaj cynamon i poczekaj, aż ciasto wystygnie przed krojeniem."
+        }
+      },
+      "boundary": "Demo wykorzystuje fikcyjne wpisy. Przypięcia i wyszukiwanie działają tylko na tej stronie i resetują się po jej opuszczeniu lub odświeżeniu.",
+      "scenarioTitle": "Krótka instrukcja",
+      "step1": "Otwórz Dokumenty i rozwiń Listę rzeczy na weekend.",
+      "step2": "Przypnij listę i zaznacz Tylko przypięte.",
+      "step3": "Przejdź do Wspomnień i wyłącz filtr, aby zobaczyć przykładowe wpisy.",
       "inquire": "Zapytaj o własny panel"
     }
   }

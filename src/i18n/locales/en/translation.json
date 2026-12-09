@@ -291,7 +291,7 @@
     },
     "work": {
       "title": "Work you can explore.",
-      "description": "Try the loyalty card and finance tracker, then browse example designs for dashboards and private web apps.",
+      "description": "Try three interactive projects, then browse example designs for dashboards and private web apps.",
       "featured": "See how a café can reward repeat visits: add the final stamp and redeem a free coffee. No account needed.",
       "concepts": "Design concepts"
     },
@@ -392,7 +392,8 @@
       "demo": "Café Loyalty Card Demo | Abel Nerea",
       "pricing": "Services & Pricing | Abel Nerea",
       "notFound": "Page Not Found | Abel Nerea",
-      "finance": "Smart Finance Tracker Demo | Abel Nerea"
+      "finance": "Smart Finance Tracker Demo | Abel Nerea",
+      "hub": "UnifiedLife Hub Demo | Abel Nerea"
     },
     "finance": {
       "title": "Smart Finance Tracker",
@@ -438,6 +439,70 @@
       "empty": "No expenses left. Add one or reset the demo.",
       "customTitle": "Need a dashboard for your business?",
       "customCopy": "Tell me which numbers you track today and what you’d like to see in one place.",
+      "inquire": "Ask about a custom dashboard"
+    },
+    "hub": {
+      "title": "UnifiedLife Hub",
+      "description": "Explore a sample family dashboard that brings trip plans, documents, and memories together. No account or real files needed.",
+      "featured": "Switch between trips, documents and memories. Open a sample record, search the archive, or pin something you’d want to find again.",
+      "try": "Try UnifiedLife Hub",
+      "archiveTitle": "Family dashboard",
+      "sample": "Fictional records",
+      "count_one": "{{count}} item",
+      "count_other": "{{count}} items",
+      "results_one": "{{count}} matching item",
+      "results_other": "{{count}} matching items",
+      "groups": "Dashboard sections",
+      "sections": {
+        "trips": "Trips",
+        "documents": "Documents",
+        "memories": "Memories"
+      },
+      "search": "Search this section",
+      "pinnedOnly": "Pinned only",
+      "empty": "No items match these filters.",
+      "clear": "Clear filters",
+      "pin": "Pin",
+      "pinned": "Pinned",
+      "pinLabel": "Pin or unpin: {{title}}",
+      "tags": {
+        "planned": "Itinerary",
+        "checklist": "Checklist",
+        "note": "Note",
+        "journal": "Journal entry",
+        "recipe": "Recipe"
+      },
+      "items": {
+        "rail": {
+          "title": "Weekend in Kraków",
+          "text": "Saturday: train from Warsaw, lunch near the Old Town, and an afternoon walk by the river. Sunday: museum visit before heading home."
+        },
+        "coast": {
+          "title": "Gdańsk by the sea",
+          "text": "A two-day plan with a morning walk along the waterfront and an afternoon at the beach, with a café picked in case it rains."
+        },
+        "packing": {
+          "title": "Weekend packing list",
+          "text": "Pack a light jacket, a phone charger, a refillable water bottle, and a copy of the train itinerary."
+        },
+        "reservation": {
+          "title": "Museum visit notes",
+          "text": "Sample reminder: arrive 15 minutes before entry. Check opening hours before leaving. There is no real reservation attached."
+        },
+        "picnic": {
+          "title": "The first picnic of spring",
+          "text": "A note about fresh bread, strawberries and an afternoon in the park when the weather finally warmed up."
+        },
+        "recipe": {
+          "title": "Sunday apple cake",
+          "text": "A family recipe note: use tart apples, add cinnamon, and let the cake cool before slicing."
+        }
+      },
+      "boundary": "This demo uses fictional records. Pins and search terms stay on this page and reset when you leave or refresh it.",
+      "scenarioTitle": "A quick tour",
+      "step1": "Open Documents and expand Weekend packing list.",
+      "step2": "Pin the list and turn on Pinned only.",
+      "step3": "Switch to Memories and turn off the filter to browse the sample archive.",
       "inquire": "Ask about a custom dashboard"
     }
   }

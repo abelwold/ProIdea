@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
+import { demoItems, findHubItems, hubSections } from '../src/lib/hub-demo.js';
 import { addExpense, budget, expenseTotals, initialDemo, parseAmount } from '../src/lib/finance-demo.js';
 import { contactFor, isService, serviceGroups, servicePrices } from '../src/data/services.js';
 
@@ -24,12 +25,12 @@ const flatten = (obj, path = '') => Object.entries(obj).flatMap(([key, value]) =
 });
 const strings = locales.map(locale => new Map(flatten(locale.studio)));
 const englishKeys = [...strings[0].keys()];
-assert.deepEqual([...strings[1].keys()].filter(key => !['demo.remaining_few', 'demo.remaining_many'].includes(key)).sort(), englishKeys.sort());
+assert.deepEqual([...strings[1].keys()].filter(key => !/_(?:few|many)$/.test(key)).sort(), englishKeys.sort());
 const tokens = value => (value.match(/\{\{\w+\}\}/g) ?? []).sort();
 for (const key of englishKeys) assert.deepEqual(tokens(strings[0].get(key)), tokens(strings[1].get(key)), key);
 for (const file of ['public/resume.pdf', 'public/resume.htm', 'dist/resume.pdf', 'dist/resume.htm']) assert.ok(!existsSync(file), file);
 const sitemap = readFileSync('public/sitemap.xml', 'utf8');
-for (const route of ['/projects', '/projects/loyalty-card', '/projects/finance-tracker', '/pricing', '/about', '/contact']) assert.ok(sitemap.includes(route + '</loc>'));
+for (const route of ['/projects', '/projects/loyalty-card', '/projects/finance-tracker', '/projects/unifiedlife-hub', '/pricing', '/about', '/contact']) assert.ok(sitemap.includes(route + '</loc>'));
 console.log('Verified service destinations and prices, EN/PL translation parity, sitemap routes, and CV exclusion.');
 
 assert.equal(parseAmount('24,50'), 2450);
@@ -46,3 +47,11 @@ assert.equal(initialDemo.entries.length, 4);
 assert.equal(addExpense(demo, { title: 'Invalid category', category: '__proto__', cents: 500 }), demo);
 assert.equal(addExpense(demo, { title: 'Zero amount', category: 'other', cents: 0 }), demo);
 console.log('Verified amount validation, cent-accurate finance totals, and immutable sample data.');
+
+const sampleHub = demoItems.map(item => ({ ...item, title: item.id === 'rail' ? 'Pociąg z Łodzi' : item.id }));
+assert.deepEqual(hubSections.map(section => findHubItems(sampleHub, { section }).length), [2, 2, 2]);
+assert.deepEqual(findHubItems(sampleHub, { section: 'trips', search: ' lodzi ' }).map(item => item.id), ['rail']);
+assert.deepEqual(findHubItems(sampleHub, { section: 'documents', pinned: ['rail', 'packing'], onlyPinned: true }).map(item => item.id), ['packing']);
+assert.deepEqual(findHubItems(sampleHub, { section: 'memories', search: '<script>' }), []);
+for (const locale of locales) for (const item of demoItems) assert.ok(locale.studio.hub.items[item.id].title && locale.studio.hub.items[item.id].text);
+console.log('Verified UnifiedLife sections, localized records, pinned filtering and Polish search normalization.');
