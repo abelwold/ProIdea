@@ -1,6 +1,6 @@
 # Abel Nerea | Freelance Web Development
 
-A bilingual freelance site with service pricing, project examples, a fictional café loyalty demo, and one shared project inquiry form. The demo runs entirely in the browser; it has no database, accounts, or real rewards.
+A bilingual freelance site with service pricing, project examples, a fictional café loyalty demo, a sample finance tracker, and one shared project inquiry form. The demos run entirely in the browser and do not save visitor inputs or use real customer data.
 
 ## Develop and verify
 

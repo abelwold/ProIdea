@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
+import { addExpense, budget, expenseTotals, initialDemo, parseAmount } from '../src/lib/finance-demo.js';
 import { contactFor, isService, serviceGroups, servicePrices } from '../src/data/services.js';
 
 const locales = ['en', 'pl'].map(lang =>
@@ -28,5 +29,20 @@ const tokens = value => (value.match(/\{\{\w+\}\}/g) ?? []).sort();
 for (const key of englishKeys) assert.deepEqual(tokens(strings[0].get(key)), tokens(strings[1].get(key)), key);
 for (const file of ['public/resume.pdf', 'public/resume.htm', 'dist/resume.pdf', 'dist/resume.htm']) assert.ok(!existsSync(file), file);
 const sitemap = readFileSync('public/sitemap.xml', 'utf8');
-for (const route of ['/projects', '/projects/loyalty-card', '/pricing', '/about', '/contact']) assert.ok(sitemap.includes(route + '</loc>'));
+for (const route of ['/projects', '/projects/loyalty-card', '/projects/finance-tracker', '/pricing', '/about', '/contact']) assert.ok(sitemap.includes(route + '</loc>'));
 console.log('Verified service destinations and prices, EN/PL translation parity, sitemap routes, and CV exclusion.');
+
+assert.equal(parseAmount('24,50'), 2450);
+assert.equal(parseAmount(' 5.2 '), 520);
+for (const malformed of ['-2', '0', '1e3', '.1', '1,200.20', '24.555', '100000', 'NaN']) assert.equal(parseAmount(malformed), null);
+const start = expenseTotals(initialDemo.entries);
+const demo = addExpense(initialDemo, { title: ' Sample lunch ', category: 'food', cents: 2450 });
+const result = expenseTotals(demo.entries);
+assert.equal(result.total, start.total + 2450);
+assert.equal(result.remaining, budget - result.total);
+assert.equal(result.byCategory.food, start.byCategory.food + 2450);
+assert.equal(demo.entries.at(-1).title, 'Sample lunch');
+assert.equal(initialDemo.entries.length, 4);
+assert.equal(addExpense(demo, { title: 'Invalid category', category: '__proto__', cents: 500 }), demo);
+assert.equal(addExpense(demo, { title: 'Zero amount', category: 'other', cents: 0 }), demo);
+console.log('Verified amount validation, cent-accurate finance totals, and immutable sample data.');

@@ -291,7 +291,7 @@
     },
     "work": {
       "title": "Work you can explore.",
-      "description": "Try the loyalty card, then browse example designs for dashboards and private web apps.",
+      "description": "Try the loyalty card and finance tracker, then browse example designs for dashboards and private web apps.",
       "featured": "See how a café can reward repeat visits: add the final stamp and redeem a free coffee. No account needed.",
       "concepts": "Design concepts"
     },
@@ -391,7 +391,54 @@
       "projects": "Selected Work | Abel Nerea",
       "demo": "Café Loyalty Card Demo | Abel Nerea",
       "pricing": "Services & Pricing | Abel Nerea",
-      "notFound": "Page Not Found | Abel Nerea"
+      "notFound": "Page Not Found | Abel Nerea",
+      "finance": "Smart Finance Tracker Demo | Abel Nerea"
+    },
+    "finance": {
+      "title": "Smart Finance Tracker",
+      "description": "Try a sample monthly budget. Add an expense and see the totals and spending chart change instantly.",
+      "featured": "Add a sample expense, see how it changes your remaining budget, and compare spending by category.",
+      "try": "Try the finance tracker",
+      "overview": "Monthly budget overview",
+      "sample": "Sample data · PLN",
+      "budget": "Monthly budget",
+      "spent": "Total spent",
+      "left": "Left to spend",
+      "over": "Over budget",
+      "chart": "Spending by category",
+      "categories": {
+        "essentials": "Essentials",
+        "transport": "Transport",
+        "food": "Food",
+        "other": "Other"
+      },
+      "examples": {
+        "supplies": "Household supplies",
+        "train": "Train pass",
+        "groceries": "Groceries",
+        "books": "Books"
+      },
+      "addTitle": "Add a sample expense",
+      "entry": "Expense name",
+      "example": "For example, lunch",
+      "amount": "Amount (PLN)",
+      "amountHint": "For example, 24.50 or 24,50.",
+      "category": "Category",
+      "add": "Add expense",
+      "reset": "Reset demo",
+      "badTitle": "Enter an expense name (up to 65 characters).",
+      "badAmount": "Enter an amount from 0.01 to 99,999.99 PLN, with no thousands separator.",
+      "added": "Added {{title}}. Budget and chart updated.",
+      "removed": "Removed {{title}}.",
+      "resetDone": "The original sample expenses are restored.",
+      "boundary": "This demo uses fictional figures. Your entries stay on this page and reset when you leave or refresh it.",
+      "expenses": "Expenses",
+      "remove": "Remove",
+      "removeEntry": "Remove expense: {{title}}",
+      "empty": "No expenses left. Add one or reset the demo.",
+      "customTitle": "Need a dashboard for your business?",
+      "customCopy": "Tell me which numbers you track today and what you’d like to see in one place.",
+      "inquire": "Ask about a custom dashboard"
     }
   }
 }

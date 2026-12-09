@@ -291,7 +291,7 @@
     },
     "work": {
       "title": "Zobacz, co tworzę.",
-      "description": "Wypróbuj kartę lojalnościową i zobacz przykładowe projekty paneli oraz prywatnych aplikacji.",
+      "description": "Wypróbuj kartę lojalnościową i planer finansów, a potem zobacz przykładowe projekty paneli i prywatnych aplikacji.",
       "featured": "Zobacz, jak kawiarnia może nagradzać stałych klientów. Dodaj ostatnią pieczątkę i odbierz kawę. Nie musisz zakładać konta.",
       "concepts": "Koncepcje projektów"
     },
@@ -393,7 +393,54 @@
       "projects": "Wybrane projekty | Abel Nerea",
       "demo": "Demo karty lojalnościowej | Abel Nerea",
       "pricing": "Usługi i cennik | Abel Nerea",
-      "notFound": "Nie znaleziono strony | Abel Nerea"
+      "notFound": "Nie znaleziono strony | Abel Nerea",
+      "finance": "Smart Finance Tracker Demo | Abel Nerea"
+    },
+    "finance": {
+      "title": "Smart Finance Tracker",
+      "description": "Wypróbuj przykładowy budżet miesięczny. Dodaj wydatek i zobacz, jak od razu zmienią się podsumowanie i wykres.",
+      "featured": "Dodaj przykładowy wydatek, sprawdź, ile zostało w budżecie, i porównaj wydatki według kategorii.",
+      "try": "Wypróbuj planer finansów",
+      "overview": "Podsumowanie budżetu miesięcznego",
+      "sample": "Dane przykładowe · PLN",
+      "budget": "Budżet miesięczny",
+      "spent": "Suma wydatków",
+      "left": "Pozostało w budżecie",
+      "over": "Przekroczenie budżetu",
+      "chart": "Wydatki według kategorii",
+      "categories": {
+        "essentials": "Podstawowe wydatki",
+        "transport": "Transport",
+        "food": "Jedzenie",
+        "other": "Inne"
+      },
+      "examples": {
+        "supplies": "Artykuły domowe",
+        "train": "Bilet kolejowy",
+        "groceries": "Zakupy spożywcze",
+        "books": "Książki"
+      },
+      "addTitle": "Dodaj przykładowy wydatek",
+      "entry": "Nazwa wydatku",
+      "example": "Na przykład obiad",
+      "amount": "Kwota (PLN)",
+      "amountHint": "Na przykład 24,50 lub 24.50.",
+      "category": "Kategoria",
+      "add": "Dodaj wydatek",
+      "reset": "Zresetuj demo",
+      "badTitle": "Wpisz nazwę wydatku (maksymalnie 65 znaków).",
+      "badAmount": "Wpisz kwotę od 0,01 do 99 999,99 PLN, bez separatora tysięcy.",
+      "added": "Dodano wydatek: {{title}}. Budżet i wykres zostały zaktualizowane.",
+      "removed": "Usunięto wydatek: {{title}}.",
+      "resetDone": "Przywrócono początkowe przykładowe wydatki.",
+      "boundary": "To demo korzysta z fikcyjnych danych. Wpisy pozostają na tej stronie i znikają, gdy ją opuścisz lub odświeżysz.",
+      "expenses": "Wydatki",
+      "remove": "Usuń",
+      "removeEntry": "Usuń wydatek: {{title}}",
+      "empty": "Brak wydatków. Dodaj nowy lub zresetuj demo.",
+      "customTitle": "Potrzebujesz panelu dla swojej firmy?",
+      "customCopy": "Opowiedz, co dziś śledzisz i które dane chcesz widzieć w jednym miejscu.",
+      "inquire": "Zapytaj o własny panel"
     }
   }
 }

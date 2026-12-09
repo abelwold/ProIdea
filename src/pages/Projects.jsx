@@ -2,10 +2,10 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import PageIntro from '../components/PageIntro';
 import LoyaltyCard from '../components/LoyaltyCard';
+import FinanceSummary from '../components/FinanceSummary';
 
 const concepts = [
   ['unifiedLife', 'unifiedlife-demo.png'],
-  ['financeTracker', 'Smart_Finance_Tracker.png'],
   ['legacyVault', 'Legacy_Vault.png'],
   ['assetManager', 'Asset_Manager.png'],
   ['milestoneTracker', 'Milestone_Tracker.png'],
@@ -26,6 +26,15 @@ export default function Projects() {
           <Link className="button button-primary" to="/projects/loyalty-card">{t('studio.demo.try')}</Link>
         </div>
         <LoyaltyCard />
+      </section>
+      <section className="shell split featured-work featured-secondary" aria-labelledby="finance-featured-title">
+        <div>
+          <p className="eyebrow">{t('studio.demo.badge')}</p>
+          <h2 id="finance-featured-title">{t('studio.finance.title')}</h2>
+          <p className="body-copy">{t('studio.finance.featured')}</p>
+          <Link className="button button-primary" to="/projects/finance-tracker">{t('studio.finance.try')}</Link>
+        </div>
+        <FinanceSummary />
       </section>
       <section className="shell section" aria-labelledby="concepts">
         <h2 id="concepts">{t('studio.work.concepts')}</h2>

@@ -6,6 +6,7 @@ import About from './pages/About';
 import Contact from './pages/Contact';
 import Projects from './pages/Projects';
 import LoyaltyDemo from './pages/LoyaltyDemo';
+import FinanceDemo from './pages/FinanceDemo';
 import Pricing from './pages/Pricing';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -13,7 +14,7 @@ import PageIntro from './components/PageIntro';
 
 const pageNames = {
   '/': 'home', '/about': 'about', '/contact': 'contact',
-  '/projects': 'projects', '/projects/loyalty-card': 'demo', '/pricing': 'pricing',
+  '/projects': 'projects', '/projects/loyalty-card': 'demo', '/projects/finance-tracker': 'finance', '/pricing': 'pricing',
 };
 const siteOrigin = 'https://pro-idea-abels-projects-56f2149c.vercel.app';
 
@@ -76,6 +77,7 @@ function SiteLayout() {
           <Route path="/" element={<Home />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/projects/loyalty-card" element={<LoyaltyDemo />} />
+          <Route path="/projects/finance-tracker" element={<FinanceDemo />} />
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
