@@ -5,8 +5,6 @@ import Contact from './pages/Contact';
 import Portfolio from './pages/Projects';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import DarkModeToggle from './components/DarkModeToggle';
-import LanguageSwitcher from './components/LanguageSwitcher';
 import PricingSection from './components/PricingSection'; // pricing component
 
 export default function App() {
@@ -25,7 +23,6 @@ export default function App() {
           </Routes>
         </main>
 
-        <DarkModeToggle />
         <Footer />
       </div>
     </Router>

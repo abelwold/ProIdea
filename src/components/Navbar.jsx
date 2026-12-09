@@ -44,8 +44,9 @@ export default function Navbar() {
           {/* Language Switcher - Desktop */}
           <div className="hidden md:block">
             <select
+              aria-label={t('nav.language')}
               onChange={handleLangChange}
-              value={i18n.language}
+              value={i18n.resolvedLanguage ?? 'en'}
               className="bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 text-gray-800 dark:text-gray-100 text-sm px-3 py-1 rounded-md focus:outline-none"
             >
               <option value="en">🇬🇧 English</option>
@@ -57,13 +58,15 @@ export default function Navbar() {
           <button
             onClick={toggleTheme}
             className="text-xl p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800 transition"
-            title="Toggle Dark Mode"
+            type="button"
+            aria-label={t('nav.theme')}
+            aria-pressed={darkMode}
           >
             {darkMode ? <FaSun className="text-yellow-400" /> : <FaMoon className="text-indigo-400" />}
           </button>
 
           {/* Mobile Menu Icon */}
-          <button onClick={toggleMenu} className="md:hidden text-2xl focus:outline-none">
+          <button type="button" aria-label={t('nav.menu')} aria-expanded={isOpen} onClick={toggleMenu} className="md:hidden text-2xl focus:outline-none">
             {isOpen ? <FiX /> : <FiMenu />}
           </button>
         </div>
@@ -107,8 +110,9 @@ export default function Navbar() {
           {/* Language Switcher - Mobile */}
           <div className="pt-2">
             <select
+              aria-label={t('nav.language')}
               onChange={handleLangChange}
-              value={i18n.language}
+              value={i18n.resolvedLanguage ?? 'en'}
               className="w-full bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 text-gray-800 dark:text-gray-100 text-sm px-3 py-2 rounded-md focus:outline-none"
             >
               <option value="en">🇬🇧 English</option>

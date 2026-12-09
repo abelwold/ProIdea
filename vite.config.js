@@ -12,13 +12,12 @@ export default defineConfig({
         'robots.txt',
         'icons/icon-192x192.png',
         'icons/icon-512x512.png',
-        'resume.pdf',
         'screenshot.png'
       ],
       workbox: {
         navigateFallback: 'index.html', // ✅ SPA-safe fallback for all routes
         navigateFallbackDenylist: [
-          /^\/resume\.pdf$/,
+          /^\/resume\.(?:pdf|htm)$/,
           /^\/icons\//,
           /^\/images\//,
           /^\/screenshot\.png$/,

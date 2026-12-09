@@ -1,149 +1,54 @@
-import React, { useState } from 'react';
-import { motion } from 'framer-motion';
-import { FaInfoCircle } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import ProjectModal from '../components/ProjectModal';
 
 const projects = [
-  {
-    key: 'unifiedLife',
-    image: '/images/unifiedlife-demo.png',
-    tags: ['React', 'Firebase', 'TailwindCSS'],
-    previewLink: '/images/unifiedlife-demo.png',
-    githubLink: '#'
-  },
-  {
-    key: 'financeTracker',
-    image: '/images/Smart_Finance_Tracker.png',
-    tags: ['Finance', 'Charts', 'CSV'],
-    previewLink: '/images/Smart_Finance_Tracker.png',
-    githubLink: '#'
-  },
-  {
-    key: 'legacyVault',
-    image: '/images/Legacy_Vault.png',
-    tags: ['Legacy', 'Media', 'Memory Vault'],
-    previewLink: '/images/Legacy_Vault.png',
-    githubLink: '#'
-  },
-  {
-    key: 'assetManager',
-    image: '/images/Asset_Manager.png',
-    tags: ['Assets', 'Family Wealth', 'Visualization'],
-    previewLink: '/images/Asset_Manager.png',
-    githubLink: '#'
-  },
-  {
-    key: 'milestoneTracker',
-    image: '/images/Milestone_Tracker.png',
-    tags: ['Milestones', 'Education', 'Timeline'],
-    previewLink: '/images/Milestone_Tracker.png',
-    githubLink: '#'
-  },
-  {
-    key: 'familyTree',
-    image: '/images/Family_Tree_Viewer.png',
-    tags: ['Graph', 'Family Tree', 'Firestore'],
-    previewLink: '/images/Family_Tree_Viewer.png',
-    githubLink: '#'
-  },
-  {
-    key: 'cloudDashboard',
-    image: '/images/Private_Cloud_Dashboard.png',
-    tags: ['File Storage', 'Firebase', 'Private'],
-    previewLink: '/images/Private_Cloud_Dashboard.png',
-    githubLink: '#'
-  }
+  { key: 'unifiedLife', image: 'unifiedlife-demo.png' },
+  { key: 'financeTracker', image: 'Smart_Finance_Tracker.png' },
+  { key: 'legacyVault', image: 'Legacy_Vault.png' },
+  { key: 'assetManager', image: 'Asset_Manager.png' },
+  { key: 'milestoneTracker', image: 'Milestone_Tracker.png' },
+  { key: 'familyTree', image: 'Family_Tree_Viewer.png' },
+  { key: 'cloudDashboard', image: 'Private_Cloud_Dashboard.png' },
 ];
 
-export default function Portfolio() {
+export default function Projects() {
   const { t } = useTranslation();
-  const [selectedKey, setSelectedKey] = useState(null);
 
   return (
-    <section id="portfolio" className="bg-white dark:bg-gray-900 py-16 px-4 sm:px-6 text-gray-900 dark:text-gray-100">
-      <div className="max-w-6xl mx-auto text-center">
-        <h2 className="text-3xl sm:text-4xl font-bold text-indigo-800 dark:text-indigo-300 mb-10 sm:mb-12">
-          {t('projects.sectionTitle')}
-        </h2>
+    <section className="bg-white px-5 py-14 text-gray-900 dark:bg-gray-900 dark:text-gray-100 sm:px-8">
+      <div className="mx-auto max-w-6xl">
+        <h1 className="text-4xl font-bold tracking-tight text-indigo-950 dark:text-indigo-200">{t('projects.sectionTitle')}</h1>
+        <p className="mb-9 mt-3 max-w-2xl text-lg leading-relaxed text-gray-700 dark:text-gray-300">{t('projects.intro')}</p>
 
-        <div className="grid gap-8 sm:gap-10 md:grid-cols-2 lg:grid-cols-3">
-          {projects.map((project, idx) => (
-            <motion.div
-              key={idx}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: idx * 0.15 }}
-              className="bg-indigo-50 dark:bg-gray-800 p-5 sm:p-6 rounded-xl shadow hover:shadow-xl transition relative group flex flex-col"
-            >
-              <div className="overflow-hidden rounded-lg mb-4">
-                <img
-                  src={project.image}
-                  alt={t(`projects.${project.key}.title`)}
-                  loading="lazy"
-                  className="w-full h-40 sm:h-48 object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-              </div>
+        <div className="grid items-start gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {projects.map(({ key, image }) => {
+            const title = t(`projects.${key}.title`);
+            const features = t(`projects.${key}.features`, { returnObjects: true });
+            const imageUrl = `/images/${image}`;
 
-              <h3 className="text-xl sm:text-2xl font-semibold text-indigo-700 dark:text-indigo-300 mb-2">
-                {t(`projects.${project.key}.title`)}
-              </h3>
-
-              <p className="text-sm sm:text-base text-gray-700 dark:text-gray-300 mb-4 flex-1">
-                {t(`projects.${project.key}.desc`)}
-              </p>
-
-              <div className="flex flex-wrap gap-2 justify-center sm:justify-start mb-4">
-                {project.tags.map((tag, i) => (
-                  <span
-                    key={i}
-                    className="bg-indigo-200 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 px-2 py-1 text-xs rounded-full"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-
-              <div className="flex flex-col sm:flex-row gap-3 justify-center sm:justify-start mt-auto text-indigo-600 dark:text-indigo-400 text-sm">
-                {project.previewLink ? (
-                  <a
-                    href={project.previewLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block overflow-hidden rounded-lg border border-gray-200 dark:border-gray-600 shadow-sm hover:shadow-md transition"
-                  >
-                    <img
-                      src={project.previewLink}
-                      alt={`${t(`projects.${project.key}.title`)} demo`}
-                      className="w-full h-auto object-cover"
-                    />
+            return (
+              <article key={key} className="overflow-hidden rounded-2xl border border-indigo-100 bg-indigo-50/60 dark:border-gray-700 dark:bg-gray-800">
+                <img src={imageUrl} alt="" loading="lazy" className="aspect-video w-full bg-indigo-100 object-cover object-top dark:bg-gray-700" />
+                <div className="p-5">
+                  <p className="text-xs font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">{t('projects.conceptLabel')}</p>
+                  <h2 className="mt-2 text-xl font-bold">{title}</h2>
+                  <p className="mt-2 text-gray-700 dark:text-gray-300">{t(`projects.${key}.desc`)}</p>
+                  <details className="mt-4">
+                    <summary className="cursor-pointer rounded text-sm font-semibold text-indigo-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 dark:text-indigo-300">{t('projects.moreInfo')}</summary>
+                    <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-gray-700 dark:text-gray-300">
+                      {features.map(feature => <li key={feature}>{feature}</li>)}
+                    </ul>
+                  </details>
+                  <a href={imageUrl} target="_blank" rel="noopener noreferrer" aria-label={t('projects.screenshotLabel', { title })} className="mt-4 inline-flex rounded text-sm font-semibold text-indigo-700 underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 dark:text-indigo-300">
+                    {t('projects.screenshot')}
                   </a>
-                ) : (
-                  <span className="text-sm text-gray-500 italic">
-                    {t('projects.previewComingSoon')}
-                  </span>
-                )}
-
-                <button
-                  onClick={() => setSelectedKey(project.key)}
-                  className="flex items-center gap-1 hover:text-indigo-500 dark:hover:text-indigo-300 justify-center"
-                >
-                  <FaInfoCircle /> {t('projects.moreInfo')}
-                </button>
-              </div>
-            </motion.div>
-          ))}
+                </div>
+              </article>
+            );
+          })}
         </div>
+        <Link to="/contact" className="mt-9 inline-flex rounded-xl bg-indigo-600 px-6 py-3 font-semibold text-white hover:bg-indigo-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{t('buttons.contact')}</Link>
       </div>
-
-      {/* ✅ Translated modal based on selectedKey */}
-      {selectedKey && (
-        <ProjectModal
-          projectKey={selectedKey}
-          onClose={() => setSelectedKey(null)}
-        />
-      )}
     </section>
   );
 }

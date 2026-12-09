@@ -1,5 +1,4 @@
-// generate-sitemap.js (ESM version)
-import { writeFileSync } from "fs";
+const { writeFileSync } = require("node:fs");
 
 const domain = "https://pro-idea-abels-projects-56f2149c.vercel.app";
 

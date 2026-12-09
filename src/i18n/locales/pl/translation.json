@@ -1,15 +1,42 @@
 {
   "hero": {
-    "headline": "Tworzenie Osobistych i Rodzinnych Doświadczeń Webowych",
-    "description": "Projektuję i buduję cyfrowe przestrzenie, które pomagają rodzinom zachować wspomnienia i łatwo zarządzać życiem cyfrowym."
+    "eyebrow": "Abel Nerea · Tworzenie stron i aplikacji",
+    "headline": "Strony i aplikacje internetowe dla małych firm",
+    "description": "Projektuję i tworzę strony firmowe, panele i narzędzia dla klientów, dopasowane do Twojej pracy. Pomagam od pierwszego szkicu aż po uruchomienie."
   },
   "buttons": {
-    "download": "Pobierz CV",
-    "projects": "Zobacz Pomysły na Projekty"
+    "contact": "Porozmawiajmy o projekcie",
+    "projects": "Zobacz przykłady projektów",
+    "pricing": "Zobacz usługi i cennik"
+  },
+  "home": {
+    "processTitle": "Jak wygląda współpraca",
+    "process": {
+      "scope": "Opowiedz mi, czego potrzebujesz. Ustalimy zakres i cenę.",
+      "build": "Zobacz pierwszą wersję i powiedz, co warto dopracować.",
+      "launch": "Uruchomimy stronę lub aplikację, a ja pokażę Ci, jak z niej korzystać."
+    },
+    "servicesTitle": "Co mogę dla Ciebie stworzyć",
+    "services": {
+      "websites": {
+        "title": "Strony firmowe",
+        "description": "Pokaż klientom swoje usługi, ceny i dane kontaktowe na stronie wygodnej na telefonie i komputerze."
+      },
+      "dashboards": {
+        "title": "Panele i aplikacje internetowe",
+        "description": "Zbierz dane, raporty i codzienne zadania w jednym narzędziu zamiast w kilku arkuszach."
+      },
+      "loyalty": {
+        "title": "Programy lojalnościowe i zamówienia",
+        "description": "Ułatw klientom zbieranie nagród i składanie zamówień bez dokładania obowiązków zespołowi."
+      }
+    },
+    "ctaTitle": "Masz pomysł na projekt?",
+    "ctaDescription": "Napisz, czego potrzebujesz, dla kogo i na kiedy."
   },
   "footer": {
     "aboutTitle": "O mnie",
-    "aboutText": "Programista i projektant tworzący spersonalizowane aplikacje internetowe — od narzędzi rodzinnych po panele finansowe — skupiając się na przejrzystości, połączeniu i trwałej wartości.",
+    "aboutText": "Tworzę strony, panele i narzędzia internetowe dla małych firm, twórców i rodzin. Dopasowuję je do tego, jak pracujesz.",
     "quickLinks": "Szybkie Linki",
     "services": "Usługi",
     "contact": "Kontakt",
@@ -27,7 +54,11 @@
     "copyright": "Wszelkie prawa zastrzeżone."
   },
   "projects": {
-    "sectionTitle": "Pomysły na Projekty",
+    "intro": "Zobacz koncepcje paneli, narzędzi rodzinnych i prywatnych aplikacji. Ilustracje przedstawiają projekty, a nie działające wersje demonstracyjne.",
+    "conceptLabel": "Podgląd koncepcji",
+    "screenshot": "Zobacz zrzut ekranu",
+    "screenshotLabel": "Zobacz zrzut ekranu: {{title}}",
+    "sectionTitle": "Przykłady projektów",
     "unifiedLife": {
       "title": "UnifiedLife Hub",
       "desc": "Scentralizowany panel do zarządzania podróżami, dokumentami, finansami i wspomnieniami.",
@@ -128,8 +159,9 @@
 }
 ,
 "contact": {
-  "title": "Skontaktuj się ze mną",
-  "description": "Czy to współpraca, freelancing, czy po prostu przywitanie — zawsze jestem otwarty na kontakt.",
+  "emailDirect": "Wolisz e-mail? Napisz bezpośrednio do mnie.",
+  "title": "Opowiedz mi o swoim projekcie",
+  "description": "Napisz, co chcesz stworzyć, dla kogo i jaki masz budżet lub termin, jeśli są już ustalone.",
   "success": "✅ Wiadomość została wysłana pomyślnie!",
   "error": "❌ Nie udało się wysłać wiadomości. Spróbuj ponownie.",
   "loading": "⏳ Wysyłam Twoją wiadomość...",
@@ -138,10 +170,13 @@
   "messageLabel": "Wiadomość",
   "namePlaceholder": "Twoje imię",
   "emailPlaceholder": "twoj@email.com",
-  "messagePlaceholder": "Napisz coś...",
+  "messagePlaceholder": "Co chcesz stworzyć? Podaj przybliżony termin lub budżet, jeśli już je znasz.",
   "button": "Wyślij wiadomość"
 },
 "nav": {
+  "language": "Język strony",
+  "theme": "Przełącz tryb ciemny",
+  "menu": "Pokaż lub ukryj menu",
   "home": "Strona Główna",
   "projects": "Projekty",
   "about": "O Mnie",
@@ -163,7 +198,7 @@
   },
   "portfolio": {
     "title": "Strona Portfolio",
-    "desc": "Personalne portfolio z animacjami i SEO, pokazujące projekty i umiejętności."
+    "desc": "Strona, na której pokażesz swoje prace i ułatwisz potencjalnym klientom kontakt."
   },
   "ecommerce": {
     "title": "Sklep Internetowy",

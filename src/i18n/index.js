@@ -5,6 +5,10 @@ import LanguageDetector from 'i18next-browser-languagedetector';
 import en from './locales/en/translation.json';
 import pl from './locales/pl/translation.json';
 
+i18n.on('languageChanged', language => {
+  document.documentElement.lang = language.startsWith('pl') ? 'pl' : 'en';
+});
+
 i18n
   .use(LanguageDetector)
   .use(initReactI18next)
