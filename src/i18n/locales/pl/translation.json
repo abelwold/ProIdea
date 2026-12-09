@@ -291,7 +291,7 @@
     },
     "work": {
       "title": "Zobacz, co tworzę.",
-      "description": "Wypróbuj trzy interaktywne projekty, a potem zobacz przykładowe projekty paneli i prywatnych aplikacji.",
+      "description": "Wypróbuj cztery interaktywne projekty, a potem zobacz przykładowe projekty paneli i prywatnych aplikacji.",
       "featured": "Zobacz, jak kawiarnia może nagradzać stałych klientów. Dodaj ostatnią pieczątkę i odbierz kawę. Nie musisz zakładać konta.",
       "concepts": "Koncepcje projektów"
     },
@@ -395,7 +395,8 @@
       "pricing": "Usługi i cennik | Abel Nerea",
       "notFound": "Nie znaleziono strony | Abel Nerea",
       "finance": "Smart Finance Tracker Demo | Abel Nerea",
-      "hub": "UnifiedLife Hub Demo | Abel Nerea"
+      "hub": "UnifiedLife Hub Demo | Abel Nerea",
+      "vault": "Legacy Vault Demo | Abel Nerea"
     },
     "finance": {
       "title": "Smart Finance Tracker",
@@ -510,6 +511,48 @@
       "step2": "Przypnij listę i zaznacz Tylko przypięte.",
       "step3": "Przejdź do Wspomnień i wyłącz filtr, aby zobaczyć przykładowe wpisy.",
       "inquire": "Zapytaj o własny panel"
+    },
+    "vault": {
+      "title": "Legacy Vault",
+      "description": "Zamknij przykładową pamiątkę w kapsule czasu, przenieś się do wybranej daty i zobacz, co otrzyma odbiorca.",
+      "featured": "Wypróbuj cyfrową kapsułę czasu. Wybierz przykładowy list, przepis lub wspomnienie, a potem przenieś się w przyszłość, by je otworzyć.",
+      "try": "Wypróbuj Legacy Vault",
+      "workshop": "Kapsuła czasu",
+      "sample": "Fikcyjne dane",
+      "choose": "1. Wybierz pamiątkę",
+      "chooseDay": "2. Wybierz datę otwarcia",
+      "seal": "Zamknij kapsułę",
+      "currentDay": "Symulowana data",
+      "openOn": "Data otwarcia",
+      "locked": "Zamknięta do dnia otwarcia",
+      "lockedBody": "Pamiątka jest ukryta w tym podglądzie. Przejdź do daty otwarcia.",
+      "ready": "Nadszedł dzień otwarcia",
+      "readyBody": "Możesz już otworzyć kapsułę i zobaczyć pamiątkę.",
+      "advance": "Przejdź do dnia otwarcia",
+      "open": "Otwórz kapsułę",
+      "reset": "Zacznij od nowa",
+      "boundary": "Demo symuluje blokadę do wybranej daty. Nie przechowuje plików, nie wysyła wiadomości ani nie zabezpiecza prawdziwych pamiątek.",
+      "scenario": "Zobacz, co widzi odbiorca",
+      "step1": "Wybierz przykładową pamiątkę i datę.",
+      "step2": "Zamknij kapsułę. Treść pamiątki będzie ukryta.",
+      "step3": "Przejdź do daty otwarcia i odsłoń pamiątkę.",
+      "inquire": "Zapytaj o własną aplikację",
+      "miniSchedule": "Wybierz datę otwarcia",
+      "miniReveal": "Odsłoń pamiątkę",
+      "items": {
+        "letter": {
+          "title": "List do przyszłości",
+          "text": "Jeśli to czytasz, mam nadzieję, że wciąż wracasz dłuższą drogą, kiedy niebo robi się różowe. Niektóre z moich najlepszych wspomnień zaczęły się od dodatkowych dziesięciu minut razem."
+        },
+        "recipe": {
+          "title": "Niedzielne placuszki",
+          "text": "Rozgnieć dojrzałego banana i wymieszaj go z dwoma jajkami. Smaż małe porcje na rozgrzanej patelni. Pierwszy placek jest dla kucharza. To ważne."
+        },
+        "memory": {
+          "title": "Piknik w deszczu",
+          "text": "Deszcz zaczął padać, gdy rozłożyliśmy koc. Przenieśliśmy się na ganek, z papierowych toreb zrobiliśmy łódki i zostaliśmy na dworze do zmroku."
+        }
+      }
     }
   }
 }

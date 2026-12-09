@@ -247,3 +247,28 @@ summary { color: var(--brand); font-weight: 750; }
 .hub-empty p { margin-bottom: .65rem; }
 @media (max-width: 770px) { .hub-layout { grid-template-columns: 1fr; } }
 @media (max-width: 440px) { .hub-toolbar { grid-template-columns: 1fr; gap: .3rem; } }
+
+.vault-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: start; gap: 1rem; padding-bottom: clamp(2.7rem, 6vw, 5rem); }
+.vault-workshop h2, .vault-aside h2 { font-size: clamp(1.35rem, 2.5vw, 1.7rem); }
+.vault-form, .vault-slot { margin-top: 1.15rem; }
+.vault-form fieldset { border: 0; padding: 0; margin: 0 0 .85rem; min-width: 0; }
+.vault-form legend { font-weight: 720; padding: 0; margin-bottom: .35rem; }
+.vault-options { display: grid; gap: .4rem; }
+.vault-option { display: flex; align-items: center; gap: .55rem; background: var(--bg); border: 1px solid var(--line); border-radius: .65rem; min-height: 2.75rem; padding: .45rem .65rem; cursor: pointer; }
+.vault-option:has(input:checked) { background: var(--soft); border-color: var(--brand); }
+.vault-option input { margin: 0; accent-color: var(--brand); flex: none; }
+.vault-button { gap: .45rem; }
+.vault-button svg, .vault-envelope > svg { flex: none; }
+.vault-dates { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .55rem; margin: 0 0 .8rem; }
+.vault-dates > div { background: var(--bg); border: 1px solid var(--line); border-radius: .65rem; padding: .48rem .7rem; }
+.vault-dates dt { color: var(--muted); font-size: .875rem; }
+.vault-dates dd { margin: 0; font-weight: 750; }
+.vault-envelope { display: flex; align-items: flex-start; gap: .85rem; padding: 1rem; border: 1px solid var(--line); border-radius: .8rem; background: radial-gradient(ellipse at top left, var(--soft), var(--bg) 90%); }
+.vault-envelope > svg, .vault-aside-icon { width: 1.6rem; height: 1.6rem; color: var(--brand); }
+.vault-envelope p { margin-top: .35rem; color: var(--muted); }
+.vault-slot .button-row { margin-top: .85rem; }
+.vault-aside-icon { margin-bottom: .55rem; }
+.vault-mini-steps { display: grid; gap: .4rem; margin: .75rem 0 0; padding: 0; list-style: none; }
+.vault-mini-steps li { display: flex; align-items: center; gap: .55rem; }
+.vault-mini-steps svg { color: var(--brand); flex: none; }
+@media (max-width: 770px) { .vault-layout { grid-template-columns: 1fr; } }

@@ -291,7 +291,7 @@
     },
     "work": {
       "title": "Work you can explore.",
-      "description": "Try three interactive projects, then browse example designs for dashboards and private web apps.",
+      "description": "Try four interactive projects, then browse example designs for dashboards and private web apps.",
       "featured": "See how a café can reward repeat visits: add the final stamp and redeem a free coffee. No account needed.",
       "concepts": "Design concepts"
     },
@@ -393,7 +393,8 @@
       "pricing": "Services & Pricing | Abel Nerea",
       "notFound": "Page Not Found | Abel Nerea",
       "finance": "Smart Finance Tracker Demo | Abel Nerea",
-      "hub": "UnifiedLife Hub Demo | Abel Nerea"
+      "hub": "UnifiedLife Hub Demo | Abel Nerea",
+      "vault": "Legacy Vault Demo | Abel Nerea"
     },
     "finance": {
       "title": "Smart Finance Tracker",
@@ -504,6 +505,48 @@
       "step2": "Pin the list and turn on Pinned only.",
       "step3": "Switch to Memories and turn off the filter to browse the sample archive.",
       "inquire": "Ask about a custom dashboard"
+    },
+    "vault": {
+      "title": "Legacy Vault",
+      "description": "Seal a fictional keepsake, jump ahead to its opening date, and see what the recipient would find.",
+      "featured": "Try a digital time capsule. Save a sample letter, recipe, or memory for the future, then jump forward to open it.",
+      "try": "Try Legacy Vault",
+      "workshop": "Time capsule",
+      "sample": "Fictional demo",
+      "choose": "1. Pick a keepsake",
+      "chooseDay": "2. Choose the opening date",
+      "seal": "Seal time capsule",
+      "currentDay": "Simulated date",
+      "openOn": "Opening date",
+      "locked": "Sealed until opening day",
+      "lockedBody": "The keepsake is hidden in this preview. Jump to the opening date to continue.",
+      "ready": "It’s opening day",
+      "readyBody": "The date has arrived. Open the capsule to reveal your keepsake.",
+      "advance": "Jump to opening day",
+      "open": "Open time capsule",
+      "reset": "Start over",
+      "boundary": "This demo simulates a date lock. It does not store files, send messages, or protect real keepsakes.",
+      "scenario": "Try the recipient’s experience",
+      "step1": "Choose a sample keepsake and a date.",
+      "step2": "Seal the capsule. Notice that the message is hidden.",
+      "step3": "Jump to the opening date and reveal the keepsake.",
+      "inquire": "Ask about a custom web app",
+      "miniSchedule": "Choose when it opens",
+      "miniReveal": "Reveal the keepsake",
+      "items": {
+        "letter": {
+          "title": "A letter for the future",
+          "text": "If you’re reading this, I hope you still take the long way home when the sky turns pink. Some of my best memories started with an extra ten minutes together."
+        },
+        "recipe": {
+          "title": "The Sunday pancakes",
+          "text": "Mash one ripe banana, whisk in two eggs, and cook small spoonfuls in a warm skillet. The first pancake is for the cook. That part matters."
+        },
+        "memory": {
+          "title": "The rainy picnic",
+          "text": "The rain came just as we unfolded the blanket. We moved to the porch, made paper boats from the picnic bags, and stayed out until dark."
+        }
+      }
     }
   }
 }

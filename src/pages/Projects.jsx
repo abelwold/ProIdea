@@ -3,10 +3,10 @@ import { useTranslation } from 'react-i18next';
 import PageIntro from '../components/PageIntro';
 import LoyaltyCard from '../components/LoyaltyCard';
 import FinanceSummary from '../components/FinanceSummary';
+import VaultSummary from '../components/VaultSummary';
 import HubSummary from '../components/HubSummary';
 
 const concepts = [
-  ['legacyVault', 'Legacy_Vault.png'],
   ['assetManager', 'Asset_Manager.png'],
   ['milestoneTracker', 'Milestone_Tracker.png'],
   ['familyTree', 'Family_Tree_Viewer.png'],
@@ -44,6 +44,15 @@ export default function Projects() {
           <Link className="button button-primary" to="/projects/unifiedlife-hub">{t('studio.hub.try')}</Link>
         </div>
         <HubSummary />
+      </section>
+      <section className="shell split featured-work featured-secondary" aria-labelledby="vault-featured-title">
+        <div>
+          <p className="eyebrow">{t('studio.demo.badge')}</p>
+          <h2 id="vault-featured-title">{t('studio.vault.title')}</h2>
+          <p className="body-copy">{t('studio.vault.featured')}</p>
+          <Link className="button button-primary" to="/projects/legacy-vault">{t('studio.vault.try')}</Link>
+        </div>
+        <VaultSummary />
       </section>
       <section className="shell section" aria-labelledby="concepts">
         <h2 id="concepts">{t('studio.work.concepts')}</h2>

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
+import { canOpen, keepsakes, makeCapsule, openingDays, sampleToday } from '../src/lib/vault-demo.js';
 import { demoItems, findHubItems, hubSections } from '../src/lib/hub-demo.js';
 import { addExpense, budget, expenseTotals, initialDemo, parseAmount } from '../src/lib/finance-demo.js';
 import { contactFor, isService, serviceGroups, servicePrices } from '../src/data/services.js';
@@ -30,7 +31,7 @@ const tokens = value => (value.match(/\{\{\w+\}\}/g) ?? []).sort();
 for (const key of englishKeys) assert.deepEqual(tokens(strings[0].get(key)), tokens(strings[1].get(key)), key);
 for (const file of ['public/resume.pdf', 'public/resume.htm', 'dist/resume.pdf', 'dist/resume.htm']) assert.ok(!existsSync(file), file);
 const sitemap = readFileSync('public/sitemap.xml', 'utf8');
-for (const route of ['/projects', '/projects/loyalty-card', '/projects/finance-tracker', '/projects/unifiedlife-hub', '/pricing', '/about', '/contact']) assert.ok(sitemap.includes(route + '</loc>'));
+for (const route of ['/projects', '/projects/loyalty-card', '/projects/finance-tracker', '/projects/unifiedlife-hub', '/projects/legacy-vault', '/pricing', '/about', '/contact']) assert.ok(sitemap.includes(route + '</loc>'));
 console.log('Verified service destinations and prices, EN/PL translation parity, sitemap routes, and CV exclusion.');
 
 assert.equal(parseAmount('24,50'), 2450);
@@ -55,3 +56,17 @@ assert.deepEqual(findHubItems(sampleHub, { section: 'documents', pinned: ['rail'
 assert.deepEqual(findHubItems(sampleHub, { section: 'memories', search: '<script>' }), []);
 for (const locale of locales) for (const item of demoItems) assert.ok(locale.studio.hub.items[item.id].title && locale.studio.hub.items[item.id].text);
 console.log('Verified UnifiedLife sections, localized records, pinned filtering and Polish search normalization.');
+
+for (const keepsake of keepsakes) {
+  for (const day of openingDays) {
+    const capsule = makeCapsule(keepsake, day);
+    assert.deepEqual(capsule, { keepsake, openingDay: day });
+    assert.equal(canOpen(capsule, sampleToday), false);
+    assert.equal(canOpen(capsule, day), true);
+  }
+  for (const locale of locales) assert.ok(locale.studio.vault.items[keepsake].title && locale.studio.vault.items[keepsake].text);
+}
+assert.equal(makeCapsule('unknown', openingDays[0]), null);
+assert.equal(makeCapsule('letter', sampleToday), null);
+assert.equal(canOpen(null, openingDays[0]), false);
+console.log('Verified the Legacy Vault opening gate, allowed sample choices, and localized keepsakes.');
