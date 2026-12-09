@@ -291,9 +291,13 @@
     },
     "work": {
       "title": "Zobacz, co tworzę.",
-      "description": "Wypróbuj pięć interaktywne projekty, a potem zobacz przykładowe projekty paneli i prywatnych aplikacji.",
+      "description": "Wypróbuj osiem interaktywnych projektów, od kawowej karty lojalnościowej po prototyp prywatnej biblioteki plików.",
       "featured": "Zobacz, jak kawiarnia może nagradzać stałych klientów. Dodaj ostatnią pieczątkę i odbierz kawę. Nie musisz zakładać konta.",
-      "concepts": "Koncepcje projektów"
+      "concepts": "Koncepcje projektów",
+      "gallery": "Więcej interaktywnych projektów",
+      "galleryIntro": "Sprawdź, jak działają. Wszystkie dema korzystają z fikcyjnych danych.",
+      "fictional": "Fikcyjne dane",
+      "inquire": "Zapytaj o własny projekt"
     },
     "demo": {
       "badge": "Interaktywne demo",
@@ -397,7 +401,10 @@
       "finance": "Smart Finance Tracker Demo | Abel Nerea",
       "hub": "UnifiedLife Hub Demo | Abel Nerea",
       "vault": "Legacy Vault Demo | Abel Nerea",
-      "assets": "Asset Manager Demo | Abel Nerea"
+      "assets": "Asset Manager Demo | Abel Nerea",
+      "milestone": "Milestone Tracker Demo | Abel Nerea",
+      "tree": "Family Tree Viewer Demo | Abel Nerea",
+      "cloud": "Private Cloud Dashboard Demo | Abel Nerea"
     },
     "finance": {
       "title": "Smart Finance Tracker",
@@ -596,6 +603,116 @@
         "bicycle": "Rower trekkingowy",
         "piano": "Pianino cyfrowe",
         "prints": "Kolekcja grafik"
+      }
+    },
+    "milestone": {
+      "title": "Milestone Tracker",
+      "description": "Przejrzyj fikcyjną oś czasu edukacji i kariery. Wybierz etap, zmień kolejność i poznaj historię każdego wydarzenia.",
+      "featured": "Przejrzyj oś czasu kursów, certyfikatów i zmian zawodowych. Wybierz etap lub otwórz opis wydarzenia.",
+      "try": "Wypróbuj Milestone Tracker",
+      "timeline": "Oś czasu Jordana",
+      "phase": "Filtruj według etapu",
+      "sort": "Sortuj według daty",
+      "details": "Przeczytaj opis",
+      "phases": {
+        "all": "Wszystkie etapy",
+        "learning": "Edukacja",
+        "career": "Kariera"
+      },
+      "orders": {
+        "newest": "Od najnowszych",
+        "oldest": "Od najstarszych"
+      },
+      "count_one": "{{count}} wydarzenie",
+      "count_few": "{{count}} wydarzenia",
+      "count_many": "{{count}} wydarzeń",
+      "count_other": "{{count}} wydarzenia",
+      "scenario": "Prześledź rozwój zawodowy",
+      "hint": "Wybierz Edukacja, posortuj od najstarszych i otwórz opis pierwszego kursu, aby zobaczyć, co stworzył Jordan.",
+      "boundary": "To fikcyjna oś czasu. Nie przechowuje certyfikatów, CV ani danych osobowych.",
+      "items": {
+        "course": {
+          "title": "Ukończenie kursu projektowania stron",
+          "text": "W ramach pracy końcowej Jordan zaprojektował prostą stronę rezerwacji dla fikcyjnej lokalnej pracowni."
+        },
+        "certificate": {
+          "title": "Zdobycie certyfikatu z dostępności",
+          "text": "Przykładowy egzamin obejmował nawigację klawiaturą, etykiety formularzy i kolejność odczytu."
+        },
+        "role": {
+          "title": "Pierwsza praca jako młodszy projektant",
+          "text": "Jordan dołączył do małego zespołu i zaczął porządkować bibliotekę komponentów."
+        },
+        "launch": {
+          "title": "Uruchomienie pierwszej strony dla klienta",
+          "text": "W fikcyjnym projekcie trudną w aktualizacji listę wydarzeń zastąpił kalendarz, który pracownia mogła samodzielnie edytować."
+        }
+      }
+    },
+    "tree": {
+      "title": "Family Tree Viewer",
+      "description": "Poznaj trzy pokolenia fikcyjnej rodziny Novaków. Wybierz osobę, aby otworzyć jej profil i przejść do profili krewnych.",
+      "featured": "Przejdź między trzema pokoleniami przykładowej rodziny. Z każdego profilu możesz przejść do rodziców, rodzeństwa lub dzieci.",
+      "try": "Wypróbuj Family Tree Viewer",
+      "family": "Rodzina Novaków",
+      "generations": {
+        "1": "Pokolenie 1",
+        "2": "Pokolenie 2",
+        "3": "Pokolenie 3"
+      },
+      "relations": {
+        "parents": "Rodzice",
+        "siblings": "Rodzeństwo",
+        "children": "Dzieci"
+      },
+      "notShown": "Nie pokazano",
+      "scenario": "Prześledź gałąź rodziny",
+      "hint": "Wybierz Lenę Novak, a potem Nię na liście dzieci. Z jej profilu możesz wrócić do Leny.",
+      "boundary": "Wszystkie osoby i historie są fikcyjne. Demo nie gromadzi ani nie przechowuje informacji o rodzinie.",
+      "bios": {
+        "mira": "Mira prowadziła odręczny dziennik każdej rodzinnej letniej podróży.",
+        "dario": "Dario nauczył Lenę i Iva naprawiać pierwsze rowery.",
+        "lena": "Lena opiekuje się rodzinnymi albumami i często chodzi z córką do biblioteki.",
+        "ivo": "Ivo wymyśla dla Tomasa bajki na dobranoc.",
+        "nia": "Nia zbiera pocztówki i chce odwiedzić wszystkie miasta z dziennika podróży Miry.",
+        "tomas": "Tomas lubi rysować mapy do bajek Iva."
+      }
+    },
+    "cloud": {
+      "title": "Private Cloud Dashboard",
+      "description": "Przejrzyj fikcyjną bibliotekę plików. Wyszukaj dokument, otwórz podgląd i porównaj widok właściciela z widokiem członka zespołu.",
+      "featured": "Przejrzyj przykładowe foldery i otwórz podgląd pliku. Zmień rolę z właściciela na członka zespołu i sprawdź, które pliki znikną.",
+      "try": "Wypróbuj Private Cloud Dashboard",
+      "library": "Biblioteka plików zespołu",
+      "role": "Podgląd jako",
+      "search": "Szukaj w tym folderze",
+      "chooseFolder": "Wybierz folder",
+      "roles": {
+        "owner": "Właściciel",
+        "teammate": "Członek zespołu"
+      },
+      "folders": {
+        "projects": "Projekty",
+        "reference": "Materiały"
+      },
+      "access": {
+        "team": "Zespół",
+        "owner": "Tylko właściciel"
+      },
+      "count_one": "{{count}} plik",
+      "count_few": "{{count}} pliki",
+      "count_many": "{{count}} plików",
+      "count_other": "{{count}} pliku",
+      "empty": "Brak pasujących plików w tym folderze dla wybranej roli.",
+      "scenario": "Porównaj dwa widoki",
+      "hint": "Otwórz Personal notes.txt w folderze Projekty jako właściciel, a potem wybierz rolę członka zespołu. Pliki zespołu pozostaną widoczne.",
+      "boundary": "Przełączanie ról to symulacja, nie prawdziwa kontrola dostępu. Nie ma logowania, przesyłania plików ani pamięci w chmurze.",
+      "files": {
+        "brief": "Przykładowy brief: Zaprojektuj jednostronicową witrynę dla lokalnej drukarni. Najważniejsze są czytelny cennik i krótki formularz wyceny.",
+        "checklist": "Przykładowa lista: Sprawdź układ mobilny, przeczytaj etykiety formularza i otwórz każdy link przed publikacją.",
+        "draft": "Fikcyjne notatki: W kolejnej wersji wypróbuj cieplejszy kolor akcentu i mniejsze logo.",
+        "guide": "Przykładowe wytyczne: Stosuj krótkie nagłówki, jeden kolor akcentu i wyraźne oznaczenie fokusu.",
+        "budget": "Fikcyjny szkic: Przeznacz jeden dzień na przegląd treści i pół dnia na końcowe testy."
       }
     }
   }

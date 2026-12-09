@@ -10,6 +10,9 @@ import FinanceDemo from './pages/FinanceDemo';
 import UnifiedLifeDemo from './pages/UnifiedLifeDemo';
 import LegacyVaultDemo from './pages/LegacyVaultDemo';
 import AssetManagerDemo from './pages/AssetManagerDemo';
+import MilestoneDemo from './pages/MilestoneDemo';
+import FamilyTreeDemo from './pages/FamilyTreeDemo';
+import PrivateCloudDemo from './pages/PrivateCloudDemo';
 import Pricing from './pages/Pricing';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -17,7 +20,8 @@ import PageIntro from './components/PageIntro';
 
 const pageNames = {
   '/': 'home', '/about': 'about', '/contact': 'contact',
-  '/projects': 'projects', '/projects/loyalty-card': 'demo', '/projects/finance-tracker': 'finance', '/projects/unifiedlife-hub': 'hub', '/projects/legacy-vault': 'vault', '/projects/asset-manager': 'assets', '/pricing': 'pricing',
+  '/projects': 'projects', '/projects/loyalty-card': 'demo', '/projects/finance-tracker': 'finance', '/projects/unifiedlife-hub': 'hub', '/projects/legacy-vault': 'vault', '/projects/asset-manager': 'assets',
+  '/projects/milestone-tracker': 'milestone', '/projects/family-tree': 'tree', '/projects/private-cloud': 'cloud', '/pricing': 'pricing',
 };
 const siteOrigin = 'https://pro-idea-abels-projects-56f2149c.vercel.app';
 
@@ -84,6 +88,9 @@ function SiteLayout() {
           <Route path="/projects/unifiedlife-hub" element={<UnifiedLifeDemo />} />
           <Route path="/projects/legacy-vault" element={<LegacyVaultDemo />} />
           <Route path="/projects/asset-manager" element={<AssetManagerDemo />} />
+          <Route path="/projects/milestone-tracker" element={<MilestoneDemo />} />
+          <Route path="/projects/family-tree" element={<FamilyTreeDemo />} />
+          <Route path="/projects/private-cloud" element={<PrivateCloudDemo />} />
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />

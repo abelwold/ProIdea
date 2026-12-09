@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
+import { cloudFiles, family, familyRelations, milestones, milestoneTimeline, visibleCloudFiles } from '../src/lib/project-demos.js';
 import { getAssetView, parseAssetValue, sampleAssets, updateAssetValue } from '../src/lib/asset-demo.js';
 import { canOpen, keepsakes, makeCapsule, openingDays, sampleToday } from '../src/lib/vault-demo.js';
 import { demoItems, findHubItems, hubSections } from '../src/lib/hub-demo.js';
@@ -32,7 +33,7 @@ const tokens = value => (value.match(/\{\{\w+\}\}/g) ?? []).sort();
 for (const key of englishKeys) assert.deepEqual(tokens(strings[0].get(key)), tokens(strings[1].get(key)), key);
 for (const file of ['public/resume.pdf', 'public/resume.htm', 'dist/resume.pdf', 'dist/resume.htm']) assert.ok(!existsSync(file), file);
 const sitemap = readFileSync('public/sitemap.xml', 'utf8');
-for (const route of ['/projects', '/projects/loyalty-card', '/projects/finance-tracker', '/projects/unifiedlife-hub', '/projects/legacy-vault', '/projects/asset-manager', '/pricing', '/about', '/contact']) assert.ok(sitemap.includes(route + '</loc>'));
+for (const route of ['/projects', '/projects/loyalty-card', '/projects/finance-tracker', '/projects/unifiedlife-hub', '/projects/legacy-vault', '/projects/asset-manager', '/projects/milestone-tracker', '/projects/family-tree', '/projects/private-cloud', '/pricing', '/about', '/contact']) assert.ok(sitemap.includes(route + '</loc>'));
 console.log('Verified service destinations and prices, EN/PL translation parity, sitemap routes, and CV exclusion.');
 
 assert.equal(parseAmount('24,50'), 2450);
@@ -84,3 +85,19 @@ assert.equal(parseAssetValue(' 7500 '), 7500);
 assert.equal(updateAssetValue(sampleAssets, 'unknown', 123), sampleAssets);
 assert.equal(updateAssetValue(sampleAssets, 'piano', 9.5), sampleAssets);
 console.log('Verified Asset Manager filters, category and total calculations, validation, and immutable sample records.');
+
+assert.deepEqual(milestoneTimeline('learning', 'oldest').map(item => item.id), ['course', 'certificate']);
+assert.deepEqual(milestoneTimeline().map(item => item.id), ['launch', 'role', 'certificate', 'course']);
+assert.deepEqual(familyRelations('lena').children.map(person => person.id), ['nia']);
+assert.deepEqual(familyRelations('lena').siblings.map(person => person.id), ['ivo']);
+assert.deepEqual(familyRelations('nia').parents.map(person => person.id), ['lena']);
+assert.deepEqual(visibleCloudFiles('projects', 'owner', ' NOTES ').map(file => file.id), ['draft']);
+assert.deepEqual(visibleCloudFiles('projects', 'teammate', ' NOTES '), []);
+assert.deepEqual(visibleCloudFiles('reference', 'teammate').map(file => file.id), ['guide']);
+assert.deepEqual(visibleCloudFiles('reference', 'invalid'), []);
+for (const locale of locales) {
+  for (const item of milestones) assert.ok(locale.studio.milestone.items[item.id].title && locale.studio.milestone.items[item.id].text);
+  for (const person of family) assert.ok(locale.studio.tree.bios[person.id]);
+  for (const file of cloudFiles) assert.ok(locale.studio.cloud.files[file.id]);
+}
+console.log('Verified timeline filters and ordering, family relationships, simulated cloud filtering, and localized records.');

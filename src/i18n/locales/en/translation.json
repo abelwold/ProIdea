@@ -291,9 +291,13 @@
     },
     "work": {
       "title": "Work you can explore.",
-      "description": "Try five interactive projects, then browse example designs for dashboards and private web apps.",
+      "description": "Try eight interactive projects, from a café loyalty card to a private file-library prototype.",
       "featured": "See how a café can reward repeat visits: add the final stamp and redeem a free coffee. No account needed.",
-      "concepts": "Design concepts"
+      "concepts": "Design concepts",
+      "gallery": "More playable projects",
+      "galleryIntro": "Explore the workflows. Every demo uses fictional sample data.",
+      "fictional": "Fictional data",
+      "inquire": "Ask about a custom project"
     },
     "demo": {
       "badge": "Interactive demo",
@@ -395,7 +399,10 @@
       "finance": "Smart Finance Tracker Demo | Abel Nerea",
       "hub": "UnifiedLife Hub Demo | Abel Nerea",
       "vault": "Legacy Vault Demo | Abel Nerea",
-      "assets": "Asset Manager Demo | Abel Nerea"
+      "assets": "Asset Manager Demo | Abel Nerea",
+      "milestone": "Milestone Tracker Demo | Abel Nerea",
+      "tree": "Family Tree Viewer Demo | Abel Nerea",
+      "cloud": "Private Cloud Dashboard Demo | Abel Nerea"
     },
     "finance": {
       "title": "Smart Finance Tracker",
@@ -588,6 +595,112 @@
         "bicycle": "Touring bicycle",
         "piano": "Digital piano",
         "prints": "Print collection"
+      }
+    },
+    "milestone": {
+      "title": "Milestone Tracker",
+      "description": "Explore a fictional timeline of education and career milestones. Filter by phase, change the order, and open the story behind each entry.",
+      "featured": "Browse a visual timeline of courses, certifications, and career moves. Filter by phase or open an entry for its story.",
+      "try": "Try Milestone Tracker",
+      "timeline": "Jordan’s milestone timeline",
+      "phase": "Filter by phase",
+      "sort": "Sort by date",
+      "details": "Read the story",
+      "phases": {
+        "all": "All phases",
+        "learning": "Education",
+        "career": "Career"
+      },
+      "orders": {
+        "newest": "Newest first",
+        "oldest": "Oldest first"
+      },
+      "count_one": "{{count}} milestone",
+      "count_other": "{{count}} milestones",
+      "scenario": "Follow a career journey",
+      "hint": "Choose Education, sort oldest first, and open the first course to read what Jordan built.",
+      "boundary": "This is a fictional timeline. No certificates, CVs, or personal records are stored.",
+      "items": {
+        "course": {
+          "title": "Completed a web design course",
+          "text": "For the final assignment, Jordan designed a simple booking page for a fictional community studio."
+        },
+        "certificate": {
+          "title": "Earned an accessibility certificate",
+          "text": "The sample assessment covered keyboard navigation, form labels, and reading order."
+        },
+        "role": {
+          "title": "Started a junior design role",
+          "text": "Jordan joined a small team and began organizing its component library."
+        },
+        "launch": {
+          "title": "Launched a first client site",
+          "text": "The fictional project replaced a hard-to-update events page with a calendar the studio could edit itself."
+        }
+      }
+    },
+    "tree": {
+      "title": "Family Tree Viewer",
+      "description": "Explore three generations of the fictional Novak family. Select a person to see their profile and follow the links to their relatives.",
+      "featured": "Move between three generations of a sample family and follow parents, siblings, and children from any profile.",
+      "try": "Try Family Tree Viewer",
+      "family": "The Novak family",
+      "generations": {
+        "1": "Generation 1",
+        "2": "Generation 2",
+        "3": "Generation 3"
+      },
+      "relations": {
+        "parents": "Parents",
+        "siblings": "Siblings",
+        "children": "Children"
+      },
+      "notShown": "None shown",
+      "scenario": "Follow a family branch",
+      "hint": "Select Lena Novak, then follow Nia under Children to see how her profile links back to Lena.",
+      "boundary": "All people and stories are fictional. The demo does not collect or store family information.",
+      "bios": {
+        "mira": "Mira kept a handwritten journal of each family summer trip.",
+        "dario": "Dario taught Lena and Ivo how to fix their first bicycles.",
+        "lena": "Lena keeps the family photo albums and takes Nia on regular trips to the library.",
+        "ivo": "Ivo makes up bedtime stories for Tomas.",
+        "nia": "Nia collects postcards and wants to visit every city in Mira’s travel journal.",
+        "tomas": "Tomas likes drawing maps for Ivo’s bedtime stories."
+      }
+    },
+    "cloud": {
+      "title": "Private Cloud Dashboard",
+      "description": "Browse a mock file library. Search, preview a sample document, and switch roles to compare what an owner and a teammate would see.",
+      "featured": "Browse sample folders and preview a file. Switch from Owner to Teammate to see which files drop out of the list.",
+      "try": "Try Private Cloud Dashboard",
+      "library": "Team file library",
+      "role": "Preview as",
+      "search": "Search this folder",
+      "chooseFolder": "Choose a folder",
+      "roles": {
+        "owner": "Owner",
+        "teammate": "Teammate"
+      },
+      "folders": {
+        "projects": "Projects",
+        "reference": "Reference"
+      },
+      "access": {
+        "team": "Team",
+        "owner": "Owner only"
+      },
+      "count_one": "{{count}} file",
+      "count_other": "{{count}} files",
+      "empty": "No matching files in this folder for the selected role.",
+      "scenario": "Compare two views",
+      "hint": "Preview Personal notes.txt under Projects as Owner, then switch to Teammate. Team files stay visible; owner-only files are hidden in that view.",
+      "boundary": "Role switching is a visual simulation, not real access control. There is no upload, sign-in, or cloud storage.",
+      "files": {
+        "brief": "Sample brief: Build a one-page site for a neighborhood print studio. Prioritize a clear price list and a quick quote form.",
+        "checklist": "Sample checklist: Verify mobile layout, read the enquiry form labels, and open every link before launch.",
+        "draft": "Fictional notes: Try a warmer accent color and a smaller wordmark in the next concept.",
+        "guide": "Sample style guide: Use short headings, one accent color, and a visible focus outline for interactive controls.",
+        "budget": "Fictional working draft: Reserve one day for content review and half a day for final checks."
       }
     }
   }
