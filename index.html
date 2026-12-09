@@ -7,7 +7,8 @@
 
   <!-- 🔍 SEO Tags -->
   <meta name="description" content="Custom websites, dashboards and customer tools for small businesses, built by freelance developer Abel Nerea." />
-  <meta name="keywords" content="Abel Nerea, portfolio, react developer, firebase, tailwind, frontend developer, dashboard apps" />
+  <link rel="canonical" href="https://pro-idea-abels-projects-56f2149c.vercel.app/" />
+  <meta name="robots" content="index, follow" />
   <meta name="author" content="Abel Nerea" />
 
   <!-- 🖼 Open Graph (for link previews) -->
@@ -25,15 +26,19 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="shortcut icon" href="/favicon.ico" />
-    <!-- 🧭 Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5W1RYJ3DLE"></script>
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){ dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-5W1RYJ3DLE');
+    // Keep existing analytics on the public homepage and site, not on preview deployments.
+    if (location.hostname === 'pro-idea-abels-projects-56f2149c.vercel.app') {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', 'G-5W1RYJ3DLE');
+      const analytics = document.createElement('script');
+      analytics.async = true;
+      analytics.src = 'https://www.googletagmanager.com/gtag/js?id=G-5W1RYJ3DLE';
+      document.head.append(analytics);
+    }
   </script>
-
 </head>
 
   <body>

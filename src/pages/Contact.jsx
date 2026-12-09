@@ -1,114 +1,106 @@
 import { useRef, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import emailjs from '@emailjs/browser';
 import { useTranslation } from 'react-i18next';
+import PageIntro from '../components/PageIntro';
+import { isService, serviceGroups } from '../data/services';
 
-export default function Contact() {
-  const formRef = useRef();
-  const [status, setStatus] = useState(null);
+const emailConfig = {
+  service: import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_2ejba7y',
+  template: import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_2qsr6pz',
+  publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY || '-8UEPi65_xh92r1MS',
+};
+
+function InquiryForm({ initialService }) {
   const { t } = useTranslation();
+  const [service, setService] = useState(initialService);
+  const [message, setMessage] = useState('');
+  const [status, setStatus] = useState('idle');
+  const submitting = useRef(false);
+  const form = useRef(null);
+  const serviceName = service ? t(`services.${service}.title`) : '';
 
-  const sendEmail = (e) => {
-    e.preventDefault();
-    if (status === 'loading') return;
+  async function send(event) {
+    event.preventDefault();
+    if (submitting.current) return;
+    if (!message.trim()) {
+      setStatus('invalid');
+      form.current?.querySelector('#contact-message')?.focus();
+      return;
+    }
+    const payload = Object.fromEntries(new FormData(form.current));
+    submitting.current = true;
     setStatus('loading');
-
-    emailjs.sendForm(
-      'service_2ejba7y',
-      'template_2qsr6pz',
-      formRef.current,
-      '-8UEPi65_xh92r1MS'
-    )
-      .then(() => {
-        setStatus('success');
-        formRef.current.reset();
-        setTimeout(() => setStatus(null), 4000);
-      })
-      .catch((error) => {
-        console.error('EmailJS Error:', error);
-        setStatus('error');
-        setTimeout(() => setStatus(null), 4000);
-      });
-  };
+    try {
+      await emailjs.send(emailConfig.service, emailConfig.template, payload, { publicKey: emailConfig.publicKey });
+      form.current.reset();
+      setService(initialService);
+      setMessage('');
+      setStatus('success');
+    } catch {
+      setStatus('error');
+    } finally {
+      submitting.current = false;
+    }
+  }
 
   return (
-    <section className="bg-indigo-50 dark:bg-gray-900 py-16 px-4 sm:px-6 text-gray-900 dark:text-gray-100">
-      <div className="max-w-3xl mx-auto text-center">
-        <h1 className="text-3xl md:text-5xl font-bold text-indigo-700 dark:text-indigo-300 mb-6">
-          {t('contact.title')}
-        </h1>
-        <p className="text-lg text-gray-700 dark:text-gray-300 mb-4">
-          {t('contact.description')}
-        </p>
+    <form className="surface inquiry-form" ref={form} onSubmit={send} aria-busy={status === 'loading'}>
+      <fieldset disabled={status === 'loading'}>
+        <legend className="form-title">{t('studio.contact.formTitle')}</legend>
+        <div className="form-grid">
+          <div className="field">
+            <label htmlFor="contact-name">{t('contact.nameLabel')}</label>
+            <input id="contact-name" name="user_name" required autoComplete="name" maxLength="120" />
+          </div>
+          <div className="field">
+            <label htmlFor="contact-email">{t('contact.emailLabel')}</label>
+            <input id="contact-email" name="user_email" type="email" required autoComplete="email" maxLength="254" />
+          </div>
+        </div>
+        <div className="field">
+          <label htmlFor="contact-service">{t('studio.contact.service')}</label>
+          <select id="contact-service" value={service} onChange={event => setService(event.target.value)}>
+            <option value="">{t('studio.contact.noService')}</option>
+            {serviceGroups.map(group => (
+              <optgroup key={group.key} label={t(`studio.prices.groups.${group.key}`)}>
+                {group.services.map(key => <option key={key} value={key}>{t(`services.${key}.title`)}</option>)}
+              </optgroup>
+            ))}
+          </select>
+        </div>
+        <div className="field">
+          <label htmlFor="contact-message">{t('studio.contact.brief')}</label>
+          <textarea id="contact-message" required rows="6" maxLength="3000" aria-describedby="brief-hint" value={message} onChange={event => setMessage(event.target.value)} />
+          <small id="brief-hint">{t('studio.contact.hint')}</small>
+        </div>
+        <input type="hidden" name="requested_service" value={serviceName} />
+        <input type="hidden" name="message" value={serviceName ? `${t('prefillMessage', { service: serviceName })}\n\n${message.trim()}` : message.trim()} />
+        <button className="button button-primary" type="submit">{t(status === 'loading' ? 'studio.contact.sending' : 'contact.button')}</button>
+      </fieldset>
+      <p className="form-status" role="status">{status === 'success' ? t('studio.contact.sent') : status === 'loading' ? t('studio.contact.sending') : ''}</p>
+      {(status === 'error' || status === 'invalid') && <p className="form-error" role="alert">{t(`studio.contact.${status}`)}</p>}
+      <p className="aside-note">{t('studio.contact.notice')}</p>
+    </form>
+  );
+}
 
-        <a href="mailto:abenerea@gmail.com" className="mb-8 inline-block rounded font-semibold text-indigo-700 underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 dark:text-indigo-300">
-          {t('contact.emailDirect')}
-        </a>
-
-        {status === 'success' && (
-          <div role="status" className="mb-6 p-4 bg-green-100 dark:bg-green-800 text-green-800 dark:text-green-100 border border-green-300 dark:border-green-600 rounded-lg">
-            {t('contact.success')}
-          </div>
-        )}
-        {status === 'error' && (
-          <div role="alert" className="mb-6 p-4 bg-red-100 dark:bg-red-800 text-red-800 dark:text-red-100 border border-red-300 dark:border-red-600 rounded-lg">
-            {t('contact.error')}
-          </div>
-        )}
-        {status === 'loading' && (
-          <div role="status" className="mb-6 p-4 bg-blue-100 dark:bg-blue-800 text-blue-800 dark:text-blue-100 border border-blue-300 dark:border-blue-600 rounded-lg">
-            {t('contact.loading')}
-          </div>
-        )}
-
-        <form ref={formRef} onSubmit={sendEmail} className="bg-white dark:bg-gray-800 shadow-lg rounded-lg p-8 text-left">
-          <div className="mb-4">
-            <label htmlFor="contact-name" className="block text-gray-700 dark:text-gray-200 font-medium mb-2">
-              {t('contact.nameLabel')}
-            </label>
-            <input
-              id="contact-name"
-              name="user_name"
-              type="text"
-              placeholder={t('contact.namePlaceholder')}
-              required
-              className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500"
-            />
-          </div>
-          <div className="mb-4">
-            <label htmlFor="contact-email" className="block text-gray-700 dark:text-gray-200 font-medium mb-2">
-              {t('contact.emailLabel')}
-            </label>
-            <input
-              id="contact-email"
-              name="user_email"
-              type="email"
-              placeholder={t('contact.emailPlaceholder')}
-              required
-              className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500"
-            />
-          </div>
-          <div className="mb-4">
-            <label htmlFor="contact-message" className="block text-gray-700 dark:text-gray-200 font-medium mb-2">
-              {t('contact.messageLabel')}
-            </label>
-            <textarea
-              id="contact-message"
-              name="message"
-              rows="5"
-              placeholder={t('contact.messagePlaceholder')}
-              required
-              className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500 resize-y"
-            ></textarea>
-          </div>
-          <button
-            type="submit"
-            disabled={status === 'loading'}
-            className="bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700 transition"
-          >
-            {t('contact.button')}
-          </button>
-        </form>
-      </div>
-    </section>
+export default function Contact() {
+  const { t } = useTranslation();
+  const [params] = useSearchParams();
+  const key = params.get('service');
+  const service = isService(key) ? key : '';
+  return (
+    <>
+      <PageIntro label={t('studio.nav.contact')} title={t('contact.title')} description={t('contact.description')} />
+      <section className="shell split inquiry-section">
+        <InquiryForm key={service} initialService={service} />
+        <aside className="surface contact-aside">
+          <h2>{t('studio.contact.emailTitle')}</h2>
+          <p>{t('studio.contact.emailCopy')}</p>
+          <a className="text-link" href="mailto:abenerea@gmail.com">abenerea@gmail.com</a>
+        </aside>
+      </section>
+    </>
   );
 }

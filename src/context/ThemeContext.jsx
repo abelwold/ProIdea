@@ -1,33 +1,23 @@
-// src/context/ThemeContext.jsx
-import { createContext, useContext, useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
+import { ThemeContext } from './theme';
 
-const ThemeContext = createContext();
+function preferredTheme() {
+  let stored;
+  try { stored = localStorage.getItem('theme'); } catch { /* Storage can be disabled. */ }
+  return stored === 'dark' || (!stored && window.matchMedia?.('(prefers-color-scheme: dark)')?.matches === true);
+}
 
 export function ThemeProvider({ children }) {
-  const [darkMode, setDarkMode] = useState(() => {
-    const saved = localStorage.getItem('theme');
-    return saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches);
-  });
+  const [darkMode, setDarkMode] = useState(preferredTheme);
 
   useEffect(() => {
-    const root = document.documentElement;
-
-    if (darkMode) {
-      root.classList.add('dark');
-      localStorage.setItem('theme', 'dark');
-    } else {
-      root.classList.remove('dark');
-      localStorage.setItem('theme', 'light');
-    }
+    document.documentElement.classList.toggle('dark', darkMode);
+    try { localStorage.setItem('theme', darkMode ? 'dark' : 'light'); } catch { /* Optional preference. */ }
   }, [darkMode]);
 
-  const toggleTheme = () => setDarkMode(prev => !prev);
-
   return (
-    <ThemeContext.Provider value={{ darkMode, toggleTheme }}>
+    <ThemeContext.Provider value={{ darkMode, toggleTheme: () => setDarkMode(value => !value) }}>
       {children}
     </ThemeContext.Provider>
   );
 }
-
-export const useTheme = () => useContext(ThemeContext);

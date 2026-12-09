@@ -7,54 +7,33 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: [
-        'favicon.svg',
-        'robots.txt',
-        'icons/icon-192x192.png',
-        'icons/icon-512x512.png',
-        'screenshot.png'
-      ],
+      includeAssets: ['favicon.ico', 'robots.txt', 'icons/icon-192x192.png', 'icons/icon-512x512.png'],
       workbox: {
-        navigateFallback: 'index.html', // ✅ SPA-safe fallback for all routes
+        navigateFallback: 'index.html',
         navigateFallbackDenylist: [
           /^\/resume\.(?:pdf|htm)$/,
+          /^\/api\//,
           /^\/icons\//,
           /^\/images\//,
-          /^\/screenshot\.png$/,
-          /^\/favicon\.svg$/,
-          /^\/robots\.txt$/
-        ]
+          /^\/favicon\.ico$/,
+          /^\/robots\.txt$/,
+          /^\/sitemap\.xml$/,
+        ],
       },
       manifest: {
-        name: 'Abel Nerea',
-        short_name: 'AbelApp',
+        name: 'Abel Nerea | Freelance Web Development',
+        short_name: 'Abel Nerea',
         start_url: '/',
         display: 'standalone',
-        background_color: '#ffffff',
-        theme_color: '#4f46e5',
-        description: "Install Abel Nerea's personalized web apps to your home screen.",
-        categories: ['portfolio', 'personalization', 'tools'],
+        background_color: '#fbfbfe',
+        theme_color: '#4936aa',
+        description: 'Freelance websites, dashboards and customer tools for small businesses.',
+        categories: ['business', 'productivity'],
         icons: [
-          {
-            src: 'icons/icon-192x192.png',
-            sizes: '192x192',
-            type: 'image/png'
-          },
-          {
-            src: 'icons/icon-512x512.png',
-            sizes: '512x512',
-            type: 'image/png'
-          }
+          { src: '/icons/icon-192x192.png', sizes: '192x192', type: 'image/png' },
+          { src: '/icons/icon-512x512.png', sizes: '512x512', type: 'image/png' },
         ],
-        screenshots: [
-          {
-            src: 'screenshot.png',
-            sizes: '1280x720',
-            type: 'image/png',
-            form_factor: 'wide'
-          }
-        ]
-      }
-    })
-  ]
+      },
+    }),
+  ],
 });

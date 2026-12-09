@@ -68,7 +68,8 @@
         "Śledzenie finansów z logiką powtarzalnych wpisów i eksportem CSV",
         "Sejf wspomnień na zdjęcia i filmy",
         "Oś czasu historii zamieszkania i podsumowanie bieżącej lokalizacji"
-      ], "fullDescription": "UnifiedLife Hub to kompleksowy panel osobisty zaprojektowany z myślą o przechowywaniu kluczowych danych życiowych. Zawiera moduły do historii podróży, dokumentów, finansów, wspomnień i miejsc zamieszkania — wszystko w jednym, bezpiecznym miejscu."
+      ],
+      "fullDescription": "UnifiedLife Hub to kompleksowy panel osobisty zaprojektowany z myślą o przechowywaniu kluczowych danych życiowych. Zawiera moduły do historii podróży, dokumentów, finansów, wspomnień i miejsc zamieszkania — wszystko w jednym, bezpiecznym miejscu."
     },
     "financeTracker": {
       "title": "Smart Finance Tracker",
@@ -79,7 +80,8 @@
         "Podsumowania w formie wykresów słupkowych i kołowych",
         "Eksport CSV do analizy",
         "Przesyłanie plików (paragony, notatki)"
-      ],"fullDescription": "Smart Finance Tracker pomaga osobom i rodzinom śledzić dochody i wydatki w sposób przejrzysty. Obsługuje powtarzające się wpisy, wykresy, przesyłanie plików i eksport CSV, zapewniając pełną kontrolę nad finansami."
+      ],
+      "fullDescription": "Smart Finance Tracker pomaga osobom i rodzinom śledzić dochody i wydatki w sposób przejrzysty. Obsługuje powtarzające się wpisy, wykresy, przesyłanie plików i eksport CSV, zapewniając pełną kontrolę nad finansami."
     },
     "legacyVault": {
       "title": "Vault Dziedzictwa",
@@ -90,7 +92,8 @@
         "Bezpieczny i prywatny dostęp dla użytkownika",
         "Zorganizowana oś czasu mediów",
         "Obsługa tagowania i kategoryzowania wspomnień"
-      ],"fullDescription": "Vault Dziedzictwa to aplikacja do przechowywania wspomnień, umożliwiająca nagrywanie i zachowywanie osobistych wiadomości audio, wideo oraz pisemnych. To cyfrowa kapsuła czasu, idealna do przekazywania miłości i historii kolejnym pokoleniom."
+      ],
+      "fullDescription": "Vault Dziedzictwa to aplikacja do przechowywania wspomnień, umożliwiająca nagrywanie i zachowywanie osobistych wiadomości audio, wideo oraz pisemnych. To cyfrowa kapsuła czasu, idealna do przekazywania miłości i historii kolejnym pokoleniom."
     },
     "assetManager": {
       "title": "Menedżer Majątku",
@@ -101,7 +104,8 @@
         "Przesyłanie dokumentów własności",
         "Kategoryzacja według członka rodziny",
         "Eksportowalne widoki"
-      ],"fullDescription": "Menedżer Majątku to narzędzie do wizualnego śledzenia majątku rodzinnego, spadków i nieruchomości. Zostało zaprojektowane z myślą o transparentności i długoterminowym planowaniu, z możliwością przesyłania dokumentów i tworzenia wykresów."
+      ],
+      "fullDescription": "Menedżer Majątku to narzędzie do wizualnego śledzenia majątku rodzinnego, spadków i nieruchomości. Zostało zaprojektowane z myślą o transparentności i długoterminowym planowaniu, z możliwością przesyłania dokumentów i tworzenia wykresów."
     },
     "milestoneTracker": {
       "title": "Śledzenie Kamieni Milowych",
@@ -112,7 +116,8 @@
         "Tagowanie według poziomu edukacji lub dziedziny",
         "Filtry wizualne według roli lub etapu",
         "Opcjonalny eksport lub druk"
-      ],"fullDescription": "Śledzenie Kamieni Milowych umożliwia dokumentowanie postępów edukacyjnych i zawodowych. Od dyplomów po zmiany kariery — aplikacja wizualizuje rozwój użytkownika w formie osi czasu i przefiltrowanych widoków."
+      ],
+      "fullDescription": "Śledzenie Kamieni Milowych umożliwia dokumentowanie postępów edukacyjnych i zawodowych. Od dyplomów po zmiany kariery — aplikacja wizualizuje rozwój użytkownika w formie osi czasu i przefiltrowanych widoków."
     },
     "familyTree": {
       "title": "Przeglądarka Drzewa Rodzinnego",
@@ -123,7 +128,8 @@
         "Kliknij, aby zobaczyć szczegóły",
         "Integracja z Firestore lub własnym backendem",
         "Zaprojektowane do użytku osobistego i rodzinnego"
-      ],"fullDescription": "Przeglądarka Drzewa Rodzinnego to interaktywne narzędzie do wizualizacji relacji rodzinnych. Dynamicznie rysuje strukturę drzewa genealogicznego z wykorzystaniem zdjęć, typów relacji i szczegółowych profili dostępnych po kliknięciu."
+      ],
+      "fullDescription": "Przeglądarka Drzewa Rodzinnego to interaktywne narzędzie do wizualizacji relacji rodzinnych. Dynamicznie rysuje strukturę drzewa genealogicznego z wykorzystaniem zdjęć, typów relacji i szczegółowych profili dostępnych po kliknięciu."
     },
     "cloudDashboard": {
       "title": "Prywatny Panel Chmurowy",
@@ -134,134 +140,260 @@
         "Kontrola dostępu dla użytkownika",
         "Podgląd obrazów/dokumentów",
         "Wyszukiwanie i sortowanie"
-      ],"fullDescription": "Prywatny Panel Chmurowy to lekka platforma do bezpiecznego udostępniania plików w rodzinie lub zespole. Dzięki integracji z Firebase, tagowaniu i filtrom wyszukiwania zapewnia szybki i prywatny dostęp do zasobów."
+      ],
+      "fullDescription": "Prywatny Panel Chmurowy to lekka platforma do bezpiecznego udostępniania plików w rodzinie lub zespole. Dzięki integracji z Firebase, tagowaniu i filtrom wyszukiwania zapewnia szybki i prywatny dostęp do zasobów."
     },
     "moreInfo": "Więcej informacji",
     "previewComingSoon": "Podgląd wkrótce dostępny"
   },
   "about": {
-  "sectionTitle": "O Mnie",
-  "intro1": "Jestem Abel Nerea — kreatywny programista i projektant mieszkający w Polsce. Łączę logikę z estetyką, aby dostarczać efektywne rozwiązania internetowe.",
-  "intro2": "Od aplikacji rodzinnych po portfolia klientów — specjalizuję się w React, Firebase i Tailwind CSS. Cenię czysty kod, responsywny design i przemyślaną obsługę użytkownika.",
-  "skillsTitle": "Moje Umiejętności",
-  "drivesMeTitle": "Co Mnie Napędza",
-  "drivesMeText": "Wierzę, że technologia ma największą wartość, gdy łączy ludzi. Niezależnie od tego, czy chodzi o zachowywanie wspomnień, czy rozwiązywanie problemów w pracy — do każdego projektu podchodzę z empatią, ciekawością i chęcią upraszczania życia.",
-  "timelineTitle": "Oś Czasu",
-  "edu": "2023 - Magister inżynierii komputerowej, Vistula University",
-  "eduDesc": "Ukończone studia ze szczególnym naciskiem na full-stack development i projekty oparte na danych.",
-  "a1qa": "2022 - Staż QA Engineer w A1QA",
-  "a1qaDesc": "Tworzenie i uruchamianie skryptów automatyzujących testy przy użyciu Selenium i GitHub.",
-  "testronic": "2021 - Tester Gier w Testronic",
-  "testronicDesc": "Wykonywanie testów eksploracyjnych i według scenariusza, raportowanie błędów w Jira.",
-  "testimonialsTitle": "Opinie",
-  "testimonial1": "\"Abel zawsze dostarczał czyste i efektywne rozwiązania oraz ulepszał procesy dzięki swojej ciekawości i duchowi zespołowemu.\" — Mentor w A1QA",
-  "testimonial2": "\"Jego umiejętność przekładania abstrakcyjnych pomysłów na funkcjonalne, przyjazne interfejsy użytkownika jest na najwyższym poziomie.\" — Były współpracownik"
-}
-,
-"contact": {
-  "emailDirect": "Wolisz e-mail? Napisz bezpośrednio do mnie.",
-  "title": "Opowiedz mi o swoim projekcie",
-  "description": "Napisz, co chcesz stworzyć, dla kogo i jaki masz budżet lub termin, jeśli są już ustalone.",
-  "success": "✅ Wiadomość została wysłana pomyślnie!",
-  "error": "❌ Nie udało się wysłać wiadomości. Spróbuj ponownie.",
-  "loading": "⏳ Wysyłam Twoją wiadomość...",
-  "nameLabel": "Imię",
-  "emailLabel": "Email",
-  "messageLabel": "Wiadomość",
-  "namePlaceholder": "Twoje imię",
-  "emailPlaceholder": "twoj@email.com",
-  "messagePlaceholder": "Co chcesz stworzyć? Podaj przybliżony termin lub budżet, jeśli już je znasz.",
-  "button": "Wyślij wiadomość"
-},
-"nav": {
-  "language": "Język strony",
-  "theme": "Przełącz tryb ciemny",
-  "menu": "Pokaż lub ukryj menu",
-  "home": "Strona Główna",
-  "projects": "Projekty",
-  "about": "O Mnie",
-  "contact": "Kontakt",
-  "pricing": "Cennik"
-},
-"services": {
-  "punchCard": {
-    "title": "System Kart Stałych Klientów",
-    "desc": "Cyfrowy system kart lojalnościowych dla restauracji lub kawiarni z analizą klientów."
+    "sectionTitle": "O Mnie",
+    "intro1": "Jestem Abel Nerea — kreatywny programista i projektant mieszkający w Polsce. Łączę logikę z estetyką, aby dostarczać efektywne rozwiązania internetowe.",
+    "intro2": "Od aplikacji rodzinnych po portfolia klientów — specjalizuję się w React, Firebase i Tailwind CSS. Cenię czysty kod, responsywny design i przemyślaną obsługę użytkownika.",
+    "skillsTitle": "Moje Umiejętności",
+    "drivesMeTitle": "Co Mnie Napędza",
+    "drivesMeText": "Wierzę, że technologia ma największą wartość, gdy łączy ludzi. Niezależnie od tego, czy chodzi o zachowywanie wspomnień, czy rozwiązywanie problemów w pracy — do każdego projektu podchodzę z empatią, ciekawością i chęcią upraszczania życia.",
+    "timelineTitle": "Oś Czasu",
+    "edu": "2023 - Magister inżynierii komputerowej, Vistula University",
+    "eduDesc": "Ukończone studia ze szczególnym naciskiem na full-stack development i projekty oparte na danych.",
+    "a1qa": "2022 - Staż QA Engineer w A1QA",
+    "a1qaDesc": "Tworzenie i uruchamianie skryptów automatyzujących testy przy użyciu Selenium i GitHub.",
+    "testronic": "2021 - Tester Gier w Testronic",
+    "testronicDesc": "Wykonywanie testów eksploracyjnych i według scenariusza, raportowanie błędów w Jira.",
+    "testimonialsTitle": "Opinie"
   },
-  "landingPage": {
-    "title": "Strona Firmowa (Landing Page)",
-    "desc": "Nowoczesna, mobilna strona z brandingiem i formularzem kontaktowym."
+  "contact": {
+    "emailDirect": "Wolisz e-mail? Napisz bezpośrednio do mnie.",
+    "title": "Opowiedz mi o swoim projekcie",
+    "description": "Napisz, co chcesz stworzyć, dla kogo i jaki masz budżet lub termin, jeśli są już ustalone.",
+    "success": "✅ Wiadomość została wysłana pomyślnie!",
+    "error": "❌ Nie udało się wysłać wiadomości. Spróbuj ponownie.",
+    "loading": "⏳ Wysyłam Twoją wiadomość...",
+    "nameLabel": "Imię",
+    "emailLabel": "Email",
+    "messageLabel": "Wiadomość",
+    "namePlaceholder": "Twoje imię",
+    "emailPlaceholder": "twoj@email.com",
+    "messagePlaceholder": "Co chcesz stworzyć? Podaj przybliżony termin lub budżet, jeśli już je znasz.",
+    "button": "Wyślij wiadomość"
   },
-  "multiPage": {
-    "title": "Wielostronicowa Strona Firmowa",
-    "desc": "Responsywna strona z wieloma podstronami oparta na React lub Next.js."
+  "nav": {
+    "language": "Język strony",
+    "theme": "Przełącz tryb ciemny",
+    "menu": "Pokaż lub ukryj menu",
+    "home": "Strona Główna",
+    "projects": "Projekty",
+    "about": "O Mnie",
+    "contact": "Kontakt",
+    "pricing": "Cennik"
   },
-  "portfolio": {
-    "title": "Strona Portfolio",
-    "desc": "Strona, na której pokażesz swoje prace i ułatwisz potencjalnym klientom kontakt."
-  },
-  "ecommerce": {
-    "title": "Sklep Internetowy",
-    "desc": "Kompletny sklep online z produktami, koszykiem i płatnościami."
-  },
-  "restaurantMenu": {
-    "title": "Menu Online + System Zamówień",
-    "desc": "Interaktywne menu z opcją zamówień na wynos lub z dostawą."
-  },
-  "firebaseSetup": {
-    "title": "Konfiguracja Firebase",
-    "desc": "Autoryzacja, baza danych Firestore i hosting aplikacji."
-  },
-  "adminDashboard": {
-    "title": "Panel Administracyjny / Aplikacja Web",
-    "desc": "Dashboard z wykresami, filtrowaniem i zarządzaniem dostępem."
-  },
-  "pwaOptimization": {
-    "title": "Optymalizacja Mobilna + PWA",
-    "desc": "Aplikacja jako PWA z lepszym UX i możliwością instalacji."
-  },
-  "seoSetup": {
-    "title": "SEO + Meta Tagi",
-    "desc": "Popraw widoczność w Google i podgląd na mediach społecznościowych."
-  },
-  "maintenance": {
-    "title": "Miesięczna Opieka Techniczna",
-    "desc": "Aktualizacje, poprawki i pomoc — do 5 małych zadań miesięcznie."
-  },
-  "customFeature": {
-    "title": "Indywidualna Funkcja",
-    "desc": "Zamówienie funkcji jak rezerwacja, filtrowanie lub animacje."
-  }
-},"pricing": {
-  "title": "💼 Pakiety Usług",
-  "subtitle": "Usługi freelance dla firm i twórców.",
-  "button": "Zamów usługę"
-},
-"pricingSections": {
-  "bundles": "Pakiety",
-  "testimonials": "Opinie Klientów",
-  "faq": "Najczęściej Zadawane Pytania",
-  "contact": "Skontaktuj się",
-  "faqItems": {
-    "delivery": {
-      "q": "Jak długo trwa dostawa?",
-      "a": "1–2 tygodnie w zależności od zakresu projektu."
+  "services": {
+    "punchCard": {
+      "title": "System Kart Stałych Klientów",
+      "desc": "Cyfrowy system kart lojalnościowych dla restauracji lub kawiarni z analizą klientów."
     },
-    "hosting": {
-      "q": "Czy potrzebuję hostingu lub domeny?",
-      "a": "Tak, potrzebujesz domeny i hostingu — mogę pomóc w konfiguracji."
+    "landingPage": {
+      "title": "Strona Firmowa (Landing Page)",
+      "desc": "Nowoczesna, mobilna strona z brandingiem i formularzem kontaktowym."
     },
-    "revisions": {
-      "q": "Czy mogę poprosić o poprawki?",
-      "a": "Oczywiście — oferuję poprawki aż do pełnej satysfakcji."
+    "multiPage": {
+      "title": "Wielostronicowa Strona Firmowa",
+      "desc": "Responsywna strona z wieloma podstronami oparta na React lub Next.js."
+    },
+    "portfolio": {
+      "title": "Strona Portfolio",
+      "desc": "Strona, na której pokażesz swoje prace i ułatwisz potencjalnym klientom kontakt."
+    },
+    "ecommerce": {
+      "title": "Sklep Internetowy",
+      "desc": "Kompletny sklep online z produktami, koszykiem i płatnościami."
+    },
+    "restaurantMenu": {
+      "title": "Menu Online + System Zamówień",
+      "desc": "Interaktywne menu z opcją zamówień na wynos lub z dostawą."
+    },
+    "firebaseSetup": {
+      "title": "Konfiguracja Firebase",
+      "desc": "Autoryzacja, baza danych Firestore i hosting aplikacji."
+    },
+    "adminDashboard": {
+      "title": "Panel Administracyjny / Aplikacja Web",
+      "desc": "Dashboard z wykresami, filtrowaniem i zarządzaniem dostępem."
+    },
+    "pwaOptimization": {
+      "title": "Optymalizacja Mobilna + PWA",
+      "desc": "Aplikacja jako PWA z lepszym UX i możliwością instalacji."
+    },
+    "seoSetup": {
+      "title": "SEO + Meta Tagi",
+      "desc": "Popraw widoczność w Google i podgląd na mediach społecznościowych."
+    },
+    "maintenance": {
+      "title": "Miesięczna Opieka Techniczna",
+      "desc": "Aktualizacje, poprawki i pomoc — do 5 małych zadań miesięcznie."
+    },
+    "customFeature": {
+      "title": "Indywidualna Funkcja",
+      "desc": "Zamówienie funkcji jak rezerwacja, filtrowanie lub animacje."
+    }
+  },
+  "pricing": {
+    "title": "💼 Pakiety Usług",
+    "subtitle": "Usługi freelance dla firm i twórców.",
+    "button": "Zamów usługę"
+  },
+  "pricingSections": {
+    "bundles": "Pakiety",
+    "testimonials": "Opinie Klientów",
+    "faq": "Najczęściej Zadawane Pytania",
+    "contact": "Skontaktuj się",
+    "faqItems": {
+      "delivery": {
+        "q": "Jak długo trwa dostawa?",
+        "a": "1–2 tygodnie w zależności od zakresu projektu."
+      },
+      "hosting": {
+        "q": "Czy potrzebuję hostingu lub domeny?",
+        "a": "Tak, potrzebujesz domeny i hostingu — mogę pomóc w konfiguracji."
+      },
+      "revisions": {
+        "q": "Czy mogę poprosić o poprawki?",
+        "a": "Oczywiście — oferuję poprawki aż do pełnej satysfakcji."
+      }
+    }
+  },
+  "prefillMessage": "Jestem zainteresowany usługą: {{service}}",
+  "studio": {
+    "nav": {
+      "skip": "Przejdź do treści",
+      "main": "Menu główne",
+      "home": "Start",
+      "projects": "Projekty",
+      "pricing": "Usługi i cennik",
+      "about": "O mnie",
+      "contact": "Opowiedz o projekcie"
+    },
+    "footer": {
+      "line": "Tworzę strony internetowe, panele i narzędzia dla małych firm."
+    },
+    "home": {
+      "eyebrow": "Tworzenie stron i aplikacji",
+      "title": "Strony internetowe i praktyczne aplikacje.",
+      "description": "Mam na imię Abel i pracuję jako niezależny programista w Polsce. Tworzę strony i narzędzia, które ułatwiają małym firmom obsługę klientów i codzienną pracę.",
+      "featured": "Wyróżniony projekt · Interaktywna wersja demonstracyjna",
+      "offerLabel": "Usługi",
+      "processLabel": "Od pomysłu do uruchomienia",
+      "learn": {
+        "websites": "Zobacz rodzaje stron",
+        "dashboards": "Zobacz narzędzia dla firm",
+        "loyalty": "Wypróbuj kartę lojalnościową"
+      }
+    },
+    "work": {
+      "title": "Zobacz, co tworzę.",
+      "description": "Wypróbuj kartę lojalnościową i zobacz przykładowe projekty paneli oraz prywatnych aplikacji.",
+      "featured": "Zobacz, jak kawiarnia może nagradzać stałych klientów. Dodaj ostatnią pieczątkę i odbierz kawę. Nie musisz zakładać konta.",
+      "concepts": "Koncepcje projektów"
+    },
+    "demo": {
+      "badge": "Interaktywne demo",
+      "sample": "Fikcyjna kawiarnia · Dane przykładowe",
+      "coffeeCard": "Karta na kawę",
+      "count": "{{count}} z {{goal}} pieczątek",
+      "reward": "Nagroda: jedna darmowa kawa",
+      "remaining_one": "Do nagrody brakuje {{count}} pieczątki.",
+      "remaining_few": "Do nagrody brakuje {{count}} pieczątek.",
+      "remaining_many": "Do nagrody brakuje {{count}} pieczątek.",
+      "remaining_other": "Do nagrody brakuje {{count}} pieczątek.",
+      "ready": "Pięć pieczątek! Darmowa kawa jest gotowa do odbioru.",
+      "redeemed": "Nagroda odebrana. Możesz znów zbierać pieczątki.",
+      "add": "Dodaj pieczątkę",
+      "redeem": "Odbierz nagrodę",
+      "reset": "Zresetuj demo",
+      "try": "Wypróbuj kartę lojalnościową",
+      "title": "Cyfrowa karta lojalnościowa dla kawiarni",
+      "description": "Interaktywny przykład pokazujący, jak mała firma może nagradzać stałych klientów bez drukowania papierowych kart.",
+      "instructionsTitle": "Sprawdź, jak to działa",
+      "step1": "Dodaj pieczątkę, aby uzupełnić przykładową kartę.",
+      "step2": "Odbierz darmową kawę i zresetuj demo, jeśli chcesz spróbować ponownie.",
+      "boundary": "To przykład z fikcyjną kawiarnią. Nie zakłada kont, nie zbiera danych klientów ani nie przyznaje prawdziwych nagród.",
+      "inquire": "Chcę kartę lojalnościową dla mojej kawiarni"
+    },
+    "prices": {
+      "title": "Usługi i cennik",
+      "description": "Ceny początkowe pomogą Ci zaplanować budżet. Przed rozpoczęciem ustalimy zakres, harmonogram i ostateczną wycenę.",
+      "currency": "Pokaż ceny w",
+      "groups": {
+        "websites": "Strony i sklepy internetowe",
+        "tools": "Aplikacje i narzędzia dla firm",
+        "support": "Konfiguracja i opieka techniczna"
+      },
+      "monthly": "{{price}} / miesiąc",
+      "from": "Od {{price}}",
+      "ask": "Zapytaj o usługę",
+      "askFor": "Zapytaj o usługę: {{service}}",
+      "faqTitle": "Przed rozpoczęciem projektu",
+      "faq": {
+        "scope": {
+          "q": "Co wpływa na ostateczną cenę?",
+          "a": "Liczba podstron, funkcje, integracje i zakres pracy nad treścią lub wyglądem. W wycenie określę dokładnie, co jest uwzględnione."
+        },
+        "hosting": {
+          "q": "Czy pomożesz z hostingiem i domeną?",
+          "a": "Tak. Jeśli już je masz, napisz, gdzie są skonfigurowane. Jeśli nie, omówimy dostępne rozwiązania i koszty przed rozpoczęciem."
+        },
+        "changes": {
+          "q": "Czy mogę zgłosić poprawki?",
+          "a": "Tak. Przed rozpoczęciem ustalimy liczbę rund poprawek i to, co obejmuje wycena. Większe zmiany lub nowe funkcje możemy wycenić osobno."
+        }
+      }
+    },
+    "about": {
+      "title": "Jestem Abel Nerea.",
+      "intro": "Pracuję w Polsce jako niezależny programista. Tworzę strony dla klientów oraz aplikacje, które ułatwiają codzienną pracę.",
+      "workingTitle": "Jak współpracuję z klientami",
+      "working": "Kontaktujesz się bezpośrednio ze mną. Ustalamy, co ma robić pierwsza wersja, przeglądamy ją wspólnie i sprawdzamy kluczowe funkcje przed uruchomieniem.",
+      "backgroundTitle": "Co wnoszę do projektu",
+      "studies": {
+        "title": "Inżynieria komputerowa",
+        "text": "Ukończyłem studia magisterskie z inżynierii komputerowej na uczelni Vistula."
+      },
+      "testing": {
+        "title": "Doświadczenie w testowaniu",
+        "text": "Testy funkcjonalne, zgłaszanie błędów i automatyzacja testów pomagają mi wychwytywać problemy przed uruchomieniem."
+      },
+      "tools": {
+        "title": "Tworzenie aplikacji internetowych",
+        "text": "Pracuję z React, Firebase i Tailwind CSS. Narzędzia dobieram do potrzeb projektu."
+      }
+    },
+    "contact": {
+      "formTitle": "Zapytanie o projekt",
+      "service": "Usługa (opcjonalnie)",
+      "noService": "Pomóż mi wybrać",
+      "brief": "Szczegóły projektu",
+      "hint": "Napisz, czego potrzebujesz, kto będzie z tego korzystać i czy masz ustalony budżet lub termin.",
+      "sending": "Wysyłanie…",
+      "sent": "Dziękuję. Zapytanie zostało wysłane.",
+      "invalid": "Opisz projekt przed wysłaniem zapytania.",
+      "error": "Nie udało się wysłać zapytania. Treść została w formularzu. Spróbuj ponownie albo napisz do mnie bezpośrednio.",
+      "notice": "Dane podane w formularzu wykorzystam, aby odpowiedzieć na zapytanie. Nie podawaj haseł, danych płatniczych ani prywatnych danych klientów.",
+      "emailTitle": "Wolisz e-mail?",
+      "emailCopy": "Możesz napisać do mnie bezpośrednio. Na początek wystarczy kilka zdań o projekcie."
+    },
+    "notFound": {
+      "title": "Tej strony tutaj nie ma.",
+      "description": "Adres mógł się zmienić. Aktualne usługi i przykłady projektów znajdziesz na stronie głównej.",
+      "home": "Wróć na stronę główną"
+    },
+    "meta": {
+      "home": "Abel Nerea | Strony i aplikacje internetowe",
+      "about": "O mnie | Abel Nerea",
+      "contact": "Zapytaj o projekt | Abel Nerea",
+      "projects": "Wybrane projekty | Abel Nerea",
+      "demo": "Demo karty lojalnościowej | Abel Nerea",
+      "pricing": "Usługi i cennik | Abel Nerea",
+      "notFound": "Nie znaleziono strony | Abel Nerea"
     }
   }
-},
-"prefillMessage": "Jestem zainteresowany usługą: {{service}}"
-
-
-
-
-
-
 }

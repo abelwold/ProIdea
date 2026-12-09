@@ -53,219 +53,345 @@
     "github": "GitHub",
     "copyright": "All rights reserved."
   },
- "projects": {
+  "projects": {
     "intro": "Explore concepts for dashboards, family tools and private web apps. The images show the designs, not live demos.",
     "conceptLabel": "Concept preview",
     "screenshot": "View screenshot",
     "screenshotLabel": "View screenshot: {{title}}",
-  "sectionTitle": "Project examples",
-  "unifiedLife": {
-    "title": "UnifiedLife Hub",
-    "desc": "A centralized dashboard for managing travel, documents, finance, and memories.",
-    "fullDescription": "UnifiedLife Hub is a comprehensive personal dashboard designed to bring together essential life data. It includes modules for travel history, document management, income/expense tracking, memory storage, and residential history — all in one secure space.",
-    "features": [
-      "Interactive travel logger with stats and filters",
-      "Secure document uploads with metadata",
-      "Finance tracker with recurring entry logic and CSV export",
-      "Memory vault for images and videos",
-      "Residence history timeline and current location summary"
-    ]
+    "sectionTitle": "Project examples",
+    "unifiedLife": {
+      "title": "UnifiedLife Hub",
+      "desc": "A centralized dashboard for managing travel, documents, finance, and memories.",
+      "fullDescription": "UnifiedLife Hub is a comprehensive personal dashboard designed to bring together essential life data. It includes modules for travel history, document management, income/expense tracking, memory storage, and residential history — all in one secure space.",
+      "features": [
+        "Interactive travel logger with stats and filters",
+        "Secure document uploads with metadata",
+        "Finance tracker with recurring entry logic and CSV export",
+        "Memory vault for images and videos",
+        "Residence history timeline and current location summary"
+      ]
+    },
+    "financeTracker": {
+      "title": "Smart Finance Tracker",
+      "desc": "Track income, expenses, and visualize your financial journey.",
+      "fullDescription": "Smart Finance Tracker helps individuals and families manage income and spending with clarity. It includes recurring logic, charts, file uploads, and CSV export to give you complete control over your financial story.",
+      "features": [
+        "Income and expense logging with categories",
+        "Recurring payments and reminders",
+        "Bar and pie chart summaries",
+        "CSV export for analysis",
+        "File upload for receipts or notes"
+      ]
+    },
+    "legacyVault": {
+      "title": "Legacy Vault",
+      "desc": "Preserve stories, messages, and memories for future generations.",
+      "fullDescription": "Legacy Vault is a memory preservation app that allows users to store personal audio, video, and written messages. It's a digital time capsule — ideal for sharing wisdom, love, and history across generations.",
+      "features": [
+        "Audio/video message uploads",
+        "Letters to the future functionality",
+        "Secure and private access per user",
+        "Organized media timelines",
+        "Support for tagging and categorizing memories"
+      ]
+    },
+    "assetManager": {
+      "title": "Asset Manager",
+      "desc": "Track and visualize family wealth and property ownership.",
+      "fullDescription": "Asset Manager is a visual finance tool that helps track assets, inheritance, and property. Designed for transparency and long-term planning, it includes upload support, charts, and family member categorization.",
+      "features": [
+        "Asset creation with owner metadata",
+        "Charts showing value by year or type",
+        "Upload ownership documents",
+        "Categorization by family member",
+        "Exportable views"
+      ]
+    },
+    "milestoneTracker": {
+      "title": "Milestone Tracker",
+      "desc": "Document and showcase educational and career achievements.",
+      "fullDescription": "Milestone Tracker allows users to document education and career growth. From certificates to job changes, it captures life’s progress with visual filters and timeline displays.",
+      "features": [
+        "Timeline of achievements by person",
+        "Document uploads (certificates, diplomas)",
+        "Tag milestones by education level or field",
+        "Visual filters by role or phase",
+        "Optional export or printing"
+      ]
+    },
+    "familyTree": {
+      "title": "Family Tree Viewer",
+      "desc": "Map family relationships visually with profile-linked data.",
+      "fullDescription": "Family Tree Viewer is an interactive tool for visualizing family connections. It renders relationships dynamically with photos, types, and click-to-view profiles for deep exploration.",
+      "features": [
+        "Dynamic tree layout using graph libraries",
+        "Profile images and relationship types",
+        "Click to view details",
+        "Firestore or custom backend integration",
+        "Designed for personal and extended family use"
+      ]
+    },
+    "cloudDashboard": {
+      "title": "Private Cloud Dashboard",
+      "desc": "Lightweight file storage system for private groups or families.",
+      "fullDescription": "Private Cloud Dashboard offers a secure and minimal file-sharing platform for families or teams. With Firebase support, tagging, and search filters, it’s easy to store and access files privately.",
+      "features": [
+        "Upload files with category and tags",
+        "Firestore/Storage backend",
+        "Access control per user",
+        "Preview support for images/docs",
+        "Search and sort utilities"
+      ]
+    },
+    "moreInfo": "More Info",
+    "previewComingSoon": "Preview Coming Soon"
   },
-  "financeTracker": {
-    "title": "Smart Finance Tracker",
-    "desc": "Track income, expenses, and visualize your financial journey.",
-    "fullDescription": "Smart Finance Tracker helps individuals and families manage income and spending with clarity. It includes recurring logic, charts, file uploads, and CSV export to give you complete control over your financial story.",
-    "features": [
-      "Income and expense logging with categories",
-      "Recurring payments and reminders",
-      "Bar and pie chart summaries",
-      "CSV export for analysis",
-      "File upload for receipts or notes"
-    ]
-  },
-  "legacyVault": {
-    "title": "Legacy Vault",
-    "desc": "Preserve stories, messages, and memories for future generations.",
-    "fullDescription": "Legacy Vault is a memory preservation app that allows users to store personal audio, video, and written messages. It's a digital time capsule — ideal for sharing wisdom, love, and history across generations.",
-    "features": [
-      "Audio/video message uploads",
-      "Letters to the future functionality",
-      "Secure and private access per user",
-      "Organized media timelines",
-      "Support for tagging and categorizing memories"
-    ]
-  },
-  "assetManager": {
-    "title": "Asset Manager",
-    "desc": "Track and visualize family wealth and property ownership.",
-    "fullDescription": "Asset Manager is a visual finance tool that helps track assets, inheritance, and property. Designed for transparency and long-term planning, it includes upload support, charts, and family member categorization.",
-    "features": [
-      "Asset creation with owner metadata",
-      "Charts showing value by year or type",
-      "Upload ownership documents",
-      "Categorization by family member",
-      "Exportable views"
-    ]
-  },
-  "milestoneTracker": {
-    "title": "Milestone Tracker",
-    "desc": "Document and showcase educational and career achievements.",
-    "fullDescription": "Milestone Tracker allows users to document education and career growth. From certificates to job changes, it captures life’s progress with visual filters and timeline displays.",
-    "features": [
-      "Timeline of achievements by person",
-      "Document uploads (certificates, diplomas)",
-      "Tag milestones by education level or field",
-      "Visual filters by role or phase",
-      "Optional export or printing"
-    ]
-  },
-  "familyTree": {
-    "title": "Family Tree Viewer",
-    "desc": "Map family relationships visually with profile-linked data.",
-    "fullDescription": "Family Tree Viewer is an interactive tool for visualizing family connections. It renders relationships dynamically with photos, types, and click-to-view profiles for deep exploration.",
-    "features": [
-      "Dynamic tree layout using graph libraries",
-      "Profile images and relationship types",
-      "Click to view details",
-      "Firestore or custom backend integration",
-      "Designed for personal and extended family use"
-    ]
-  },
-  "cloudDashboard": {
-    "title": "Private Cloud Dashboard",
-    "desc": "Lightweight file storage system for private groups or families.",
-    "fullDescription": "Private Cloud Dashboard offers a secure and minimal file-sharing platform for families or teams. With Firebase support, tagging, and search filters, it’s easy to store and access files privately.",
-    "features": [
-      "Upload files with category and tags",
-      "Firestore/Storage backend",
-      "Access control per user",
-      "Preview support for images/docs",
-      "Search and sort utilities"
-    ]
-  },
-  "moreInfo": "More Info",
-  "previewComingSoon": "Preview Coming Soon"
-}
-,
   "about": {
-  "sectionTitle": "About Me",
-  "intro1": "I'm Abel Nerea — a creative developer and designer based in Poland. I blend logic and aesthetics to deliver impactful web solutions.",
-  "intro2": "From personal family apps to client portfolios, I specialize in React, Firebase, and Tailwind CSS. I value clean code, responsive design, and purposeful user experience.",
-  "skillsTitle": "My Skills",
-  "drivesMeTitle": "What Drives Me",
-  "drivesMeText": "I believe technology is best when it brings people together. Whether it's preserving memories through apps or solving workflow problems, I approach each project with empathy, curiosity, and a desire to simplify lives.",
-  "timelineTitle": "Timeline",
-  "edu": "2023 - MSc in Computer Engineering, Vistula University",
-  "eduDesc": "Graduated with a strong focus on full-stack development and data-driven projects.",
-  "a1qa": "2022 - QA Engineer Intern at A1QA",
-  "a1qaDesc": "Built and ran automation scripts using Selenium and GitHub for collaborative testing.",
-  "testronic": "2021 - Game Tester at Testronic",
-  "testronicDesc": "Performed exploratory and scripted tests, logged bugs using Jira.",
-  "testimonialsTitle": "Testimonials",
-  "testimonial1": "\"Abel consistently delivered clean, efficient solutions and contributed to better workflows with his curiosity and team spirit.\" — Mentor at A1QA",
-  "testimonial2": "\"His ability to translate abstract ideas into working, user-friendly interfaces is top-notch.\" — Former Project Collaborator"
-}
-,"contact": {
-  "emailDirect": "Prefer email? Contact me directly.",
-  "title": "Tell me about your project",
-  "description": "Tell me what you’d like to build, who it’s for, and any budget or timeline you have in mind.",
-  "success": "✅ Message sent successfully!",
-  "error": "❌ Failed to send message. Please try again.",
-  "loading": "⏳ Sending your message...",
-  "nameLabel": "Name",
-  "emailLabel": "Email",
-  "messageLabel": "Message",
-  "namePlaceholder": "Your name",
-  "emailPlaceholder": "you@example.com",
-  "messagePlaceholder": "What would you like to build? Include a target date or budget if you have one.",
-  "button": "Send Message"
-},"nav": {
-  "language": "Site language",
-  "theme": "Toggle dark mode",
-  "menu": "Toggle navigation menu",
-  "home": "Home",
-  "projects": "Projects",
-  "about": "About",
-  "contact": "Contact",
-  "pricing": "Pricing"
-},
-"services": {
-  "punchCard": {
-    "title": "Loyalty Punch Card System",
-    "desc": "Custom digital punch card system for restaurants or coffee shops, with customer tracking and analytics."
+    "sectionTitle": "About Me",
+    "intro1": "I'm Abel Nerea — a creative developer and designer based in Poland. I blend logic and aesthetics to deliver impactful web solutions.",
+    "intro2": "From personal family apps to client portfolios, I specialize in React, Firebase, and Tailwind CSS. I value clean code, responsive design, and purposeful user experience.",
+    "skillsTitle": "My Skills",
+    "drivesMeTitle": "What Drives Me",
+    "drivesMeText": "I believe technology is best when it brings people together. Whether it's preserving memories through apps or solving workflow problems, I approach each project with empathy, curiosity, and a desire to simplify lives.",
+    "timelineTitle": "Timeline",
+    "edu": "2023 - MSc in Computer Engineering, Vistula University",
+    "eduDesc": "Graduated with a strong focus on full-stack development and data-driven projects.",
+    "a1qa": "2022 - QA Engineer Intern at A1QA",
+    "a1qaDesc": "Built and ran automation scripts using Selenium and GitHub for collaborative testing.",
+    "testronic": "2021 - Game Tester at Testronic",
+    "testronicDesc": "Performed exploratory and scripted tests, logged bugs using Jira.",
+    "testimonialsTitle": "Testimonials"
   },
-  "landingPage": {
-    "title": "Business Website (Landing Page)",
-    "desc": "Modern, mobile-first landing page with branding and contact form."
+  "contact": {
+    "emailDirect": "Prefer email? Contact me directly.",
+    "title": "Tell me about your project",
+    "description": "Tell me what you’d like to build, who it’s for, and any budget or timeline you have in mind.",
+    "success": "✅ Message sent successfully!",
+    "error": "❌ Failed to send message. Please try again.",
+    "loading": "⏳ Sending your message...",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "messageLabel": "Message",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "What would you like to build? Include a target date or budget if you have one.",
+    "button": "Send Message"
   },
-  "multiPage": {
-    "title": "Multi-Page Business Website",
-    "desc": "Responsive website with multiple pages built using React or Next.js."
+  "nav": {
+    "language": "Site language",
+    "theme": "Toggle dark mode",
+    "menu": "Toggle navigation menu",
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "pricing": "Pricing"
   },
-  "portfolio": {
-    "title": "Portfolio Website",
-    "desc": "A custom site to showcase your work and give prospective clients a clear way to get in touch."
-  },
-  "ecommerce": {
-    "title": "E-commerce Storefront",
-    "desc": "Complete online store with product pages, cart, and payment integration."
-  },
-  "restaurantMenu": {
-    "title": "Restaurant Menu + Ordering System",
-    "desc": "Interactive food menu and basic online ordering system for takeaway or delivery."
-  },
-  "firebaseSetup": {
-    "title": "Firebase App Setup",
-    "desc": "Authentication, Firestore database, and hosting for web apps."
-  },
-  "adminDashboard": {
-    "title": "Admin Dashboard / Web App Panel",
-    "desc": "Functional dashboard with charts, access control, and filtering tools."
-  },
-  "pwaOptimization": {
-    "title": "Mobile Optimization + PWA",
-    "desc": "Make your web app installable and mobile-first for better user experience."
-  },
-  "seoSetup": {
-    "title": "SEO + Meta Tags Setup",
-    "desc": "Improve Google indexing and social media preview visibility."
-  },
-  "maintenance": {
-    "title": "Monthly Maintenance",
-    "desc": "Ongoing bug fixes and content updates. Up to 5 small tasks/month."
-  },
-  "customFeature": {
-    "title": "Custom Feature Development",
-    "desc": "Request a feature like booking, search filters, or animations."
-  }
-},"pricing": {
-  "title": "💼 Service Packages",
-  "subtitle": "Freelance services tailored for businesses and creatives.",
-  "button": "Request Service"
-}
-,
-"pricingSections": {
-  "bundles": "Bundles",
-  "testimonials": "Testimonials",
-  "faq": "Frequently Asked Questions",
-  "contact": "Get in Touch",
-  "faqItems": {
-    "delivery": {
-      "q": "How long does delivery take?",
-      "a": "1–2 weeks depending on the project scope."
+  "services": {
+    "punchCard": {
+      "title": "Loyalty Punch Card System",
+      "desc": "Custom digital punch card system for restaurants or coffee shops, with customer tracking and analytics."
     },
-    "hosting": {
-      "q": "Do I need hosting/domain?",
-      "a": "Yes, a domain + hosting is required, but I can help you set it up."
+    "landingPage": {
+      "title": "Business Website (Landing Page)",
+      "desc": "Modern, mobile-first landing page with branding and contact form."
     },
-    "revisions": {
-      "q": "Can I request changes after delivery?",
-      "a": "Absolutely — I offer revisions until you're satisfied."
+    "multiPage": {
+      "title": "Multi-Page Business Website",
+      "desc": "Responsive website with multiple pages built using React or Next.js."
+    },
+    "portfolio": {
+      "title": "Portfolio Website",
+      "desc": "A custom site to showcase your work and give prospective clients a clear way to get in touch."
+    },
+    "ecommerce": {
+      "title": "E-commerce Storefront",
+      "desc": "Complete online store with product pages, cart, and payment integration."
+    },
+    "restaurantMenu": {
+      "title": "Restaurant Menu + Ordering System",
+      "desc": "Interactive food menu and basic online ordering system for takeaway or delivery."
+    },
+    "firebaseSetup": {
+      "title": "Firebase App Setup",
+      "desc": "Authentication, Firestore database, and hosting for web apps."
+    },
+    "adminDashboard": {
+      "title": "Admin Dashboard / Web App Panel",
+      "desc": "Functional dashboard with charts, access control, and filtering tools."
+    },
+    "pwaOptimization": {
+      "title": "Mobile Optimization + PWA",
+      "desc": "Make your web app installable and mobile-first for better user experience."
+    },
+    "seoSetup": {
+      "title": "SEO + Meta Tags Setup",
+      "desc": "Improve Google indexing and social media preview visibility."
+    },
+    "maintenance": {
+      "title": "Monthly Maintenance",
+      "desc": "Ongoing bug fixes and content updates. Up to 5 small tasks/month."
+    },
+    "customFeature": {
+      "title": "Custom Feature Development",
+      "desc": "Request a feature like booking, search filters, or animations."
+    }
+  },
+  "pricing": {
+    "title": "💼 Service Packages",
+    "subtitle": "Freelance services tailored for businesses and creatives.",
+    "button": "Request Service"
+  },
+  "pricingSections": {
+    "bundles": "Bundles",
+    "testimonials": "Testimonials",
+    "faq": "Frequently Asked Questions",
+    "contact": "Get in Touch",
+    "faqItems": {
+      "delivery": {
+        "q": "How long does delivery take?",
+        "a": "1–2 weeks depending on the project scope."
+      },
+      "hosting": {
+        "q": "Do I need hosting/domain?",
+        "a": "Yes, a domain + hosting is required, but I can help you set it up."
+      },
+      "revisions": {
+        "q": "Can I request changes after delivery?",
+        "a": "Absolutely — I offer revisions until you're satisfied."
+      }
+    }
+  },
+  "prefillMessage": "I'm interested in the service: {{service}}",
+  "studio": {
+    "nav": {
+      "skip": "Skip to content",
+      "main": "Main navigation",
+      "home": "Home",
+      "projects": "Work",
+      "pricing": "Services & pricing",
+      "about": "About",
+      "contact": "Start a project"
+    },
+    "footer": {
+      "line": "Freelance websites, dashboards and customer tools for small businesses."
+    },
+    "home": {
+      "eyebrow": "Freelance web development",
+      "title": "Custom websites and practical web apps.",
+      "description": "I’m Abel, a freelance developer in Poland. I build websites and tools that make it easier for small businesses to serve customers and manage daily work.",
+      "featured": "Featured project · Interactive demo",
+      "offerLabel": "Services",
+      "processLabel": "From idea to launch",
+      "learn": {
+        "websites": "See website options",
+        "dashboards": "Explore business tools",
+        "loyalty": "Try the loyalty demo"
+      }
+    },
+    "work": {
+      "title": "Work you can explore.",
+      "description": "Try the loyalty card, then browse example designs for dashboards and private web apps.",
+      "featured": "See how a café can reward repeat visits: add the final stamp and redeem a free coffee. No account needed.",
+      "concepts": "Design concepts"
+    },
+    "demo": {
+      "badge": "Interactive demo",
+      "sample": "Fictional café · Sample data",
+      "coffeeCard": "Coffee card",
+      "count": "{{count}} of {{goal}} stamps",
+      "reward": "Reward: one free coffee",
+      "remaining_one": "{{count}} more stamp to unlock the reward.",
+      "remaining_other": "{{count}} more stamps to unlock the reward.",
+      "ready": "Five stamps! Your free coffee is ready.",
+      "redeemed": "Reward redeemed. Your next card starts at zero.",
+      "add": "Add a stamp",
+      "redeem": "Redeem reward",
+      "reset": "Reset demo",
+      "try": "Try the loyalty card",
+      "title": "A digital loyalty card for cafés",
+      "description": "An interactive example of how a small business could reward regulars without printing paper cards.",
+      "instructionsTitle": "Try a customer visit",
+      "step1": "Add a stamp to complete the sample card.",
+      "step2": "Redeem the free coffee, then reset if you want to try again.",
+      "boundary": "This sample uses a fictional café. It doesn’t create an account, collect customer data or award real rewards.",
+      "inquire": "Get a loyalty card for my café"
+    },
+    "prices": {
+      "title": "Services & pricing",
+      "description": "Use these starting prices to plan your budget. I’ll confirm the scope, schedule and final quote before we begin.",
+      "currency": "Show prices in",
+      "groups": {
+        "websites": "Websites & storefronts",
+        "tools": "Apps & business tools",
+        "support": "Setup & ongoing support"
+      },
+      "monthly": "{{price}} / month",
+      "from": "From {{price}}",
+      "ask": "Ask about this service",
+      "askFor": "Ask about {{service}}",
+      "faqTitle": "Before you start",
+      "faq": {
+        "scope": {
+          "q": "What affects the final price?",
+          "a": "The number of pages, required features, integrations and the amount of content or design work. I’ll confirm what’s included in the quote."
+        },
+        "hosting": {
+          "q": "Can you help with hosting and a domain?",
+          "a": "Yes. If you already have both, tell me where they’re set up. Otherwise, we can discuss options and any ongoing costs before starting."
+        },
+        "changes": {
+          "q": "Can I request changes?",
+          "a": "Yes. We’ll agree on the review rounds and what’s included before work begins. New features or major scope changes can be quoted separately."
+        }
+      }
+    },
+    "about": {
+      "title": "I’m Abel Nerea.",
+      "intro": "I’m an independent web developer based in Poland. I build customer-facing sites and tools that help people get everyday work done.",
+      "workingTitle": "How I work with clients",
+      "working": "You deal directly with me. We agree on what the first version needs to do, review it together, and test the important flows before launch.",
+      "backgroundTitle": "What I bring to a project",
+      "studies": {
+        "title": "Computer engineering",
+        "text": "Master’s degree in Computer Engineering from Vistula University."
+      },
+      "testing": {
+        "title": "A testing background",
+        "text": "Experience with functional testing, bug reporting and test automation helps me look for problems before launch."
+      },
+      "tools": {
+        "title": "Hands-on web development",
+        "text": "I work with React, Firebase and Tailwind CSS, choosing the tools that fit the project."
+      }
+    },
+    "contact": {
+      "formTitle": "Project inquiry",
+      "service": "Service (optional)",
+      "noService": "Help me choose",
+      "brief": "Project details",
+      "hint": "What do you need, who will use it, and do you have a budget or deadline in mind?",
+      "sending": "Sending…",
+      "sent": "Your inquiry was submitted. Thank you.",
+      "invalid": "Please describe your project before sending.",
+      "error": "The form couldn’t send your inquiry. Your message is still here. Try again or email me directly.",
+      "notice": "I use the details you send to reply to your inquiry. Please don’t include passwords, payment information or private customer records.",
+      "emailTitle": "Prefer email?",
+      "emailCopy": "You can also write to me directly. A few sentences about your project are enough to get started."
+    },
+    "notFound": {
+      "title": "That page isn’t here.",
+      "description": "It may have moved. You can find the current services and project examples on the homepage.",
+      "home": "Back to home"
+    },
+    "meta": {
+      "home": "Abel Nerea | Freelance Web Development",
+      "about": "About Abel Nerea | Freelance Web Developer",
+      "contact": "Start a Project | Abel Nerea",
+      "projects": "Selected Work | Abel Nerea",
+      "demo": "Café Loyalty Card Demo | Abel Nerea",
+      "pricing": "Services & Pricing | Abel Nerea",
+      "notFound": "Page Not Found | Abel Nerea"
     }
   }
-},
-"prefillMessage": "I'm interested in the service: {{service}}"
-
-
-
 }
